@@ -70,9 +70,8 @@ export function ConsentProvider({ children }: { children: React.ReactNode }) {
       decidedAt: new Date(now).toISOString(),
     });
     setPreferencesOpen(false);
-    // Withdrawal from an already-running tracker: remove the script now, and
-    // reload for a clean teardown — but ONLY if the refusal actually persisted,
-    // so we never reload back into a stale, still-stored analytics=true record.
+    // Disable the running SDK and clear its queue before reloading. The off
+    // flags stay attached even if preference persistence is unavailable.
     if (prevAnalytics && !nextAnalytics) {
       if (typeof document !== 'undefined') removeWebmasterID(document);
       if (persisted) reloadPage();

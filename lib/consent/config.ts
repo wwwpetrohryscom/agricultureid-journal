@@ -11,7 +11,7 @@ import type { ConsentState } from '@/lib/consent/types';
  * whose version does not match this is treated as undecided (fail closed), so
  * the banner re-appears and analytics stays off until a fresh opt-in.
  */
-export const CONSENT_VERSION = 1;
+export const CONSENT_VERSION = 2;
 
 /** First-party storage key for the single consent preference record. */
 export const CONSENT_STORAGE_KEY = 'agricultureid_consent';
@@ -59,7 +59,7 @@ export const CONSENT_CATEGORIES: readonly CategoryInfo[] = [
     key: 'analytics',
     label: 'Analytics',
     description:
-      'Allows WebmasterID to measure website usage and performance. Off unless you turn it on.',
+      'Allows WebmasterID to measure page visits, interactions and active time. Off unless you turn it on.',
     required: false,
   },
 ] as const;

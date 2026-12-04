@@ -177,3 +177,8 @@
     @apply text-base;
   }
 }
+
+/* Consent UI is owned by AgricultureID, including the persistent footer control. */
+#wmid-consent-wm_e5zinq4tbv63jqtx {
+  display: none !important;
+}
