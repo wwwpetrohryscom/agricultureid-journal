@@ -55,8 +55,9 @@ export function ConsentBanner() {
           <p className="mt-1 text-sm leading-6 text-ink-700">
             We use necessary technologies to operate this website. With your
             permission, we also use WebmasterID analytics to understand website
-            usage and improve AgricultureID. Analytics is optional and remains
-            disabled unless you accept it. See our{' '}
+            visits, interactions and active time to improve AgricultureID.
+            Analytics is optional and remains disabled unless you accept it. See
+            our{' '}
             <a
               href={platformUrl('/privacy')}
               className="font-medium text-olive-800 underline hover:text-olive-900"
