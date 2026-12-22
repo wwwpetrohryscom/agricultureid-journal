@@ -22,8 +22,10 @@ publication or a correction over here.
 
    ```bash
    npm ci && npm run build   # next build → out/, then cloudflare/assemble.mjs → dist/
-   npx wrangler@4 deploy     # the `agricultureid-journal` Worker
+   npm run validate:seo && npm run validate:routing     # the `agricultureid-journal` Worker
    ```
+
+   As of 2026-12-22, production also contains separately managed WebmasterID modules. Check the active version and preserve its modules, bindings and routing during asset releases. Follow the [platform asset release procedure](https://github.com/wwwpetrohryscom/agricultureid/blob/main/docs/cloudflare-deployment.md) with the Journal Worker, its own runtime settings and `dist/`. Deploying from the base Wrangler file alone would remove the additional modules. Confirm that `/journal.txt` serves the exported front page payload for in-Journal navigation.
 
    The item is live at `agricultureid.com/journal/<section>/<slug>`. Merging
    alone publishes nothing: there is no Git integration.

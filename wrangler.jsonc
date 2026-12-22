@@ -1,9 +1,8 @@
 // Cloudflare Workers deployment for agricultureid.com/journal.
-// See docs/journal-publishing-workflow.md. Deploy from a clean build:
-//   npm run build && npx wrangler@4 deploy
+// Base configuration only. Preserve separately managed production modules.
+// See docs/journal-publishing-workflow.md for asset releases.
 //
-// Assets only: there is no Worker script, so nothing here can proxy, rewrite
-// or render — the Worker serves the files in dist/ and nothing else.
+// This base configuration describes the static export in dist/.
 {
   "name": "agricultureid-journal",
   "account_id": "dc473bc4777ac1f776161ce969194ac1",

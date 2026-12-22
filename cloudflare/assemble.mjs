@@ -43,6 +43,9 @@ if (!existsSync(join(OUT, 'index.html'))) {
 rmSync(DIST, { recursive: true, force: true });
 cpSync(OUT, join(DIST, BASE), { recursive: true });
 renameSync(join(DIST, BASE, 'index.html'), join(DIST, `${BASE}.html`));
+// Within Journal, Next prefetches the home page as /journal.txt. Keep
+// the exported /journal/index.txt available to older clients as well.
+cpSync(join(OUT, 'index.txt'), join(DIST, `${BASE}.txt`));
 // The route `agricultureid.com/journal*` also catches paths such as
 // /journalism, which resolve above dist/journal/. Their nearest 404 page is
 // this one, so they get the Journal's 404 (status 404) rather than a bare one.

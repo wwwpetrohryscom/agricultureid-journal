@@ -107,6 +107,16 @@ if (!existsSync(join(DIST, `${BASE.slice(1)}.html`)))
 if (existsSync(join(OUT, 'index.html')))
   fail(`dist${BASE}/index.html exists — ${BASE} would redirect to ${BASE}/`);
 
+// Client navigation from an article to Latest uses this exact URL.
+const homePayload = join(DIST, `${BASE.slice(1)}.txt`);
+const exportedPayload = join(process.cwd(), 'out', 'index.txt');
+if (
+  !existsSync(homePayload) ||
+  !existsSync(exportedPayload) ||
+  !readFileSync(homePayload).equals(readFileSync(exportedPayload))
+)
+  fail(`${BASE}.txt must match the exported front page payload`);
+
 const redirects = existsSync(join(DIST, '_redirects'))
   ? readFileSync(join(DIST, '_redirects'), 'utf8')
   : '';
