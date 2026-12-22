@@ -277,6 +277,7 @@ export const DATA_NATURES = [
   'REVISED',
   'FORECAST',
   'PROVISIONAL',
+  'MIXED',
 ] as const;
 export type DataNature = (typeof DATA_NATURES)[number];
 
@@ -286,6 +287,7 @@ export const DATA_NATURE_LABEL: Record<DataNature, string> = {
   REVISED: 'Revised',
   FORECAST: 'Forecast',
   PROVISIONAL: 'Provisional',
+  MIXED: 'Multiple data types',
 };
 
 /* -------------------------------------------------------------------------- */
@@ -366,6 +368,7 @@ export interface RelatedEntities {
   authorities?: readonly string[];
   registries?: readonly string[];
   regulations?: readonly string[];
+  dataPages?: readonly (keyof typeof import('@/lib/entities').DATA_PAGES)[];
   datasets?: readonly string[];
   tools?: readonly string[];
   countries?: readonly string[];

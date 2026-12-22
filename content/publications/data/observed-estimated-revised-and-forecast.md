@@ -1,91 +1,109 @@
 ---
 slug: observed-estimated-revised-and-forecast
-title: Observed, estimated, revised and forecast
-subtitle: Four kinds of agricultural number that look identical on a page
-description: Statistical agencies publish observations, estimates, revisions and forecasts in the same tables, in the same columns, in the same units. Telling them apart is not a presentational nicety.
+title: Observed, estimated, revised and forecast agricultural data
+subtitle: How two identical irrigation figures can tell different stories
+description: Learn how to read observed, estimated, revised and forecast agricultural data using FAOSTAT irrigation flags and a USDA corn cost forecast.
 section: data
 publicationType: DATA_NOTE
-dataNature: OBSERVED
-status: PUBLISHED
+dataNature: MIXED
+status: CORRECTED
 datePublished: '2026-09-01'
+dateModified: '2026-12-22'
 authors: [agricultureid-data]
-tags: [methodology, statistics, provenance]
-summary: Fewer than 40% of the agricultural water figures AgricultureID holds from FAO are figures a country officially reported. The rest are FAO's own estimates and imputations, flagged in the same column — and the flag is the whole story.
+tags: [methodology, statistics, provenance, irrigation, FAOSTAT]
+summary: An observation records what someone measured or counted. An estimate uses evidence to infer a value. A forecast looks ahead. A revision changes a previously published figure and can apply to any of the other three.
 keyPoints:
-  - A flag on a value says who produced it, and it travels with the value everywhere.
-  - Every USDA ERS cost-of-production figure AgricultureID holds is a forecast, marked F by the source.
-  - A number without its kind is not a smaller claim than a number with it. It is a different claim.
+  - An official statistic can be an estimate. The agency that published it and the method it used are separate questions.
+  - The same US irrigation area appears twice in FAOSTAT. One year carries the official flag A and the next carries the imputation flag I.
+  - Keep the source flag, reference year, unit and release date with every number you quote.
+correctionHistory:
+  - date: '2026-12-22'
+    note: The original summary attributed all 4,398 irrigation values outside the official category to FAO estimates or imputations. Of those, 1,238 carry X for an external organization and 3,160 carry I for imputation.
+updateHistory:
+  - date: '2026-12-22'
+    note: Added the 2023 and 2024 US records, the conversion to hectares and a checklist for comparing releases.
 sources:
   - id: faostat-rl
     title: 'FAOSTAT — Land, Inputs and Sustainability: Land Use'
     organization: Food and Agriculture Organization of the United Nations
     url: https://www.fao.org/faostat/en/#data/RL
     sourceType: INTERGOVERNMENTAL
-    accessedAt: '2026-08-27'
-    supports: Per-value flags A (official), E (estimated), I (imputed by a receiving agency), X (from an external organization).
+    accessedAt: '2026-12-22'
+    supports: US irrigation records and flag definitions in the AgricultureID extract of 27 August 2026. Counts refer to that extract alone.
   - id: ers-cop
     title: Commodity Costs and Returns
     organization: United States Department of Agriculture — Economic Research Service
     url: https://www.ers.usda.gov/data-products/commodity-costs-and-returns
     sourceType: STATISTICS_AGENCY
-    accessedAt: '2026-08-27'
-    supports: Cost-of-production estimates published for forecast years, marked with F.
+    accessedAt: '2026-12-22'
+    supports: The 2026F–2027F cost-of-production series for major US field crops. The corn example uses the release held on 27 August 2026.
 related:
-  datasets: []
+  dataPages: [climate-and-water, americas-grain-exporters]
 ---
 
-Open any agricultural statistics table and the numbers look the same. Same
-column, same units, same number of decimal places. Some of them are records of
-what happened. Some are the agency's best guess at what happened. Some are
-guesses at what will happen. Nothing about the typography tells you which.
+## What is the difference between observed and estimated data?
 
-The agencies do tell you. They tell you in a flag, a footnote or a letter beside
-the year, and that marker is routinely the first thing lost when a number is
-copied into a chart, a headline or a knowledge base.
+A farmer measures the weight of grain in a truck. A survey team uses weights
+from a sample of farms to estimate the harvest for a region. The weighbridge
+readings are observations. The regional total is an estimate, even if a
+national statistics office publishes it as an official figure.
 
-## What the flags say
+An **imputation** fills a missing value. It is a specific use of estimation.
+To see why that distinction matters, follow one item for two consecutive years.
 
-FAO puts a single letter on every value in its land use tables: **A** for an
-official value the country reported, **E** for a value FAO estimated, **I** for a
-value FAO imputed, **X** for a value taken from another organisation.
+## Two US irrigation records with the same value
 
-Of the 7,074 irrigation figures AgricultureID holds from that source, 2,676 —
-38% — carry the A flag. The majority are the agency's own work, published in the
-same column, formatted identically.
+In the FAOSTAT Land Use extract retrieved on 27 August 2026, select **United
+States of America** and **Agriculture area actually irrigated**. Keep the
+published unit, thousands of hectares, until you have read the flag.
 
-This is not a criticism of FAO. Estimating and imputing is what a global
-statistical agency is for; the alternative to an imputed value is usually a gap
-that makes the whole series unusable. The failure would be to reproduce those
-values without the flag, at which point a reader has no way to tell a reported
-national statistic from a modelled one.
+- **2023 · 21,503.04 · A.** FAOSTAT identifies this as an official value.
+  That flag alone cannot tell us whether every hectare was measured.
+- **2024 · 21,503.04 · I.** The receiving agency imputed the value. The
+  matching digits do not establish that the area stayed constant in the field.
 
-## The letter that changes everything
+Multiply 21,503.04 by 1,000 to get **21,503,040 hectares**. A sentence that
+preserves the evidence is “FAOSTAT gives an imputed US agricultural area
+actually irrigated of 21,503,040 hectares for 2024.” Switching to land
+equipped for irrigation would answer a different question about infrastructure.
 
-The USDA Economic Research Service publishes cost-of-production estimates by
-crop. AgricultureID holds 306 of them. Every single one is a forecast: the source
-labels the years 2026F and 2027F, and the F is the whole of what distinguishes
-this dataset from an accounting of what farms actually spent.
+### What do the FAOSTAT flags mean?
 
-Drop the F and the sentence "growing an acre of maize costs \$935.79" becomes a
-statement about the world rather than a projection for a year that has not
-finished. It reads as a measurement. It is not one.
+Of the 7,074 irrigation records in this extract, **2,676** are official
+(**A**, about 38%), **3,160** are imputed by a receiving agency (**I**) and
+**1,238** come from an external organization (**X**). The codebook also
+defines **E** for an estimated value. No row in this extract carries E.
+The percentages describe the records AgricultureID selected, each counted
+once regardless of its area. They tell us nothing about the share of the
+world’s irrigated land that was measured directly.
 
-## Revisions are their own category
+## What makes a number a forecast?
 
-A revised figure is neither the original observation nor a new one. Agencies
-revise as late returns arrive, and a series that looks stable in one release can
-move materially in the next. A corpus that overwrites the old value silently
-loses the fact that the number changed — which is often the most interesting
-thing about it.
+A forecast describes an outcome that was still uncertain when the agency
+published it. In the USDA Economic Research Service file retrieved on
+27 August 2026, the US total for corn under “Total, costs listed” was
+**$935.79 per planted acre for 2026F**. The F marks a forecast. A later
+reader still needs that label, even after the crop year ends.
 
-AgricultureID keeps immutable snapshots with checksums, so the previous release
-is still there, and change is derived by comparing them rather than asserted.
+All 306 cost entries in this extract are forecasts for 2026F or 2027F.
+To assess accuracy, compare a forecast with a later estimate for the same
+crop, geography, cost categories and planted-acre basis.
 
-## What this costs us
+## How can I tell whether a value was revised?
 
-Carrying the kind of every number means the platform publishes fewer clean
-statements than it could. It means a chart sometimes needs a footnote. It means
-we say "the source forecasts" where a competitor says "costs are".
+Hold the reference period fixed and compare two releases. If the agency
+changes its figure for the **same year** after receiving late reports, the
+new figure is a revision. The two irrigation rows above cover different years,
+so they cannot demonstrate a revision.
 
-The alternative is a number that is real, sourced, correctly transcribed, and
-about something other than what the reader thinks.
+For a comparison such as cereal yield in the Americas, keep the same indicator
+and unit across countries. Then check that the reference year is common to
+all four countries. A download date tells you when someone retrieved the
+table, even if the harvest happened years earlier.
+
+## What should I save with a figure?
+
+1. Copy the exact item name, geography, reference period and unit.
+2. Keep the value and its flag together. Look up the code in that dataset’s legend.
+3. Save the source, release identifier and retrieval date. Record any unit conversion.
+4. When a later release arrives, check for changes to the value, flag and definition before calculating a trend.

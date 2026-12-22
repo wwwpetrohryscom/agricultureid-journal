@@ -1,12 +1,18 @@
 import { SITE, journalUrl } from '@/lib/site';
-import { escapeXml, feedItems, publicationUrl, rfc822 } from '@/lib/feed-items';
+import {
+  escapeXml,
+  latestChange,
+  feedItems,
+  publicationUrl,
+  rfc822,
+} from '@/lib/feed-items';
 import { PUBLICATION_TYPE_LABEL } from '@/types/publication';
 
 export const dynamic = 'force-static';
 
 export async function GET() {
   const items = await feedItems();
-  const latest = items[0]?.dateModified ?? items[0]?.datePublished;
+  const latest = latestChange(items);
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">

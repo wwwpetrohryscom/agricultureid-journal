@@ -174,3 +174,39 @@ describe('journal — the reverse-integration contract stays small', () => {
     for (const p of items) expect(p.bodyText.length).toBeGreaterThan(0);
   });
 });
+
+describe('FAOSTAT data note', () => {
+  const note = pubs.find(
+    (p) => p.slug === 'observed-estimated-revised-and-forecast',
+  )!;
+  it('discloses the correction and preserves the original publication date', () => {
+    expect(note.status).toBe('CORRECTED');
+    expect(note.dataNature).toBe('MIXED');
+    expect(note.datePublished).toBe('2026-09-01');
+    expect(note.correctionHistory?.[0]?.date).toBe(note.dateModified);
+    expect(note.correctionHistory?.[0]?.note).toContain('1,238');
+    expect(note.bodyHtml).toContain('21,503,040 hectares');
+    expect(note.bodyHtml).toContain('2026F');
+  });
+  it('resolves both tables on the main platform and rejects unknown data pages', async () => {
+    const { entityPath } = await import('@/lib/entities');
+    expect(
+      note.related?.dataPages?.map((key) => entityPath('dataPages', key)),
+    ).toEqual([
+      '/climate-and-water#irrigation-flags',
+      '/compare/countries/americas-grain-exporters',
+    ]);
+    expect(() => entityPath('dataPages', 'other')).toThrow();
+  });
+});
+
+it('includes late corrections in feed and section dates without reordering articles', async () => {
+  const { latestChange } = await import('@/lib/feed-items');
+  const pages = [
+    { datePublished: '2026-09-10' },
+    { datePublished: '2026-09-01', dateModified: '2026-12-22' },
+  ];
+  expect(latestChange(pages)).toBe('2026-12-22');
+  expect(pages[0]?.datePublished).toBe('2026-09-10');
+  expect(latestChange([])).toBeUndefined();
+});

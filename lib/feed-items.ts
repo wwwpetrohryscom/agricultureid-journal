@@ -34,3 +34,13 @@ export function rfc822(iso: string): string {
 export function rfc3339(iso: string): string {
   return `${iso}T00:00:00Z`;
 }
+
+/** Order follows publication, so an older article can carry the newest change. */
+export function latestChange(
+  items: readonly Pick<Publication, 'dateModified' | 'datePublished'>[],
+): string | undefined {
+  return items
+    .map((p) => p.dateModified ?? p.datePublished)
+    .sort()
+    .at(-1);
+}

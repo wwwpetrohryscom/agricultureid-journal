@@ -12,7 +12,23 @@
  * declared entity references against a small checked-in manifest of known
  * slugs, and in the main platform's own rendered-link audit.
  */
+export const DATA_PAGES = {
+  'climate-and-water': {
+    path: '/climate-and-water#irrigation-flags',
+    label: 'FAOSTAT irrigation records and flags',
+  },
+  'americas-grain-exporters': {
+    path: '/compare/countries/americas-grain-exporters',
+    label: 'Cereal yields in the Americas',
+  },
+} as const;
+
+export function isDataPage(slug: string): slug is keyof typeof DATA_PAGES {
+  return Object.hasOwn(DATA_PAGES, slug);
+}
+
 export const ENTITY_PATHS = {
+  dataPages: '',
   crops: 'crops',
   cultivars: 'cultivars',
   livestock: 'livestock',
@@ -36,11 +52,16 @@ export const ENTITY_FAMILY_LABEL: Record<EntityFamily, string> = {
   registries: 'Official registry',
   regulations: 'Compliance topic',
   datasets: 'Dataset',
+  dataPages: 'Data tables',
   tools: 'Tool',
   countries: 'Country',
 };
 
 /** Path on the main platform for one entity, relative to the site root. */
 export function entityPath(family: EntityFamily, slug: string): string {
+  if (family === 'dataPages') {
+    if (!isDataPage(slug)) throw new Error('Unknown data page: ' + slug);
+    return DATA_PAGES[slug].path;
+  }
   return `/${ENTITY_PATHS[family]}/${slug}`;
 }

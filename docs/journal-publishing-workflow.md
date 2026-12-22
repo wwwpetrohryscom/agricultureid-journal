@@ -44,13 +44,13 @@ change.
 
 ## What the format obliges you to supply
 
-| Format                                                                                                                                                | Must also carry                                                                                   |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `REGULATORY_UPDATE`                                                                                                                                   | `regulatoryStage` — proposal, consultation, adopted, in force, superseded, guidance or decision   |
-| `RESEARCH_NOTE`                                                                                                                                       | `researchKind` — preprint, peer reviewed, observational, experimental, modelled, official release |
-| `MARKET_BRIEF`, `DATA_NOTE`                                                                                                                           | `dataNature` — observed, estimated, revised, provisional or forecast                              |
-| `NEWS`, `MARKET_BRIEF`, `REGULATORY_UPDATE`, `POLICY_UPDATE`, `RESEARCH_NOTE`, `DATA_NOTE`, `INPUT_UPDATE`, `CLIMATE_BRIEF`, `ANALYSIS`, `CORRECTION` | at least one entry in `sources`                                                                   |
-| any item with `heroImage`                                                                                                                             | `heroAlt`, and `heroCredit` or `heroSource`                                                       |
+| Format                                                                                                                                                | Must also carry                                                                                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `REGULATORY_UPDATE`                                                                                                                                   | `regulatoryStage` — proposal, consultation, adopted, in force, superseded, guidance or decision                          |
+| `RESEARCH_NOTE`                                                                                                                                       | `researchKind` — preprint, peer reviewed, observational, experimental, modelled, official release                        |
+| `MARKET_BRIEF`, `DATA_NOTE`                                                                                                                           | `dataNature` — observed, estimated, revised, provisional, forecast or mixed (when several kinds are explicitly compared) |
+| `NEWS`, `MARKET_BRIEF`, `REGULATORY_UPDATE`, `POLICY_UPDATE`, `RESEARCH_NOTE`, `DATA_NOTE`, `INPUT_UPDATE`, `CLIMATE_BRIEF`, `ANALYSIS`, `CORRECTION` | at least one entry in `sources`                                                                                          |
+| any item with `heroImage`                                                                                                                             | `heroAlt`, and `heroCredit` or `heroSource`                                                                              |
 
 ## Editorial states
 
@@ -77,7 +77,7 @@ different admissions and are kept apart.
 
 ## Linking into the knowledge base
 
-Use the typed `related` fields, not links written into the prose:
+Use the typed `related` fields. For platform tables, `related.dataPages` accepts keys from `DATA_PAGES` in `lib/entities.ts`. Check the target against the deployed platform when adding a key.
 
 ```yaml
 related:

@@ -1,5 +1,5 @@
 import { journalUrl } from '@/lib/site';
-import { escapeXml } from '@/lib/feed-items';
+import { escapeXml, latestChange } from '@/lib/feed-items';
 import {
   activeSections,
   promotedPublications,
@@ -22,17 +22,21 @@ export async function GET() {
   const sections = await activeSections();
   const items = await publicPublications();
   const promoted = await promotedPublications();
-  const newest =
-    promoted[0]?.dateModified ?? promoted[0]?.datePublished ?? '1970-01-01';
+  const newest = latestChange(promoted) ?? '1970-01-01';
 
-  const urls: { loc: string; lastmod: string; priority: string }[] = [
+  const registerDate = items
+    .flatMap((p) => [
+      ...(p.updateHistory ?? []),
+      ...(p.correctionHistory ?? []),
+    ])
+    .map((entry) => entry.date)
+    .sort()
+    .at(-1);
+  const urls: { loc: string; lastmod?: string; priority: string }[] = [
     { loc: journalUrl(), lastmod: newest, priority: '1.0' },
     ...sections.map((s) => ({
       loc: journalUrl(s),
-      lastmod:
-        promoted.find((p) => p.section === s)?.dateModified ??
-        promoted.find((p) => p.section === s)?.datePublished ??
-        newest,
+      lastmod: latestChange(promoted.filter((p) => p.section === s)) ?? newest,
       priority: '0.7',
     })),
     ...items.map((p) => ({
@@ -42,7 +46,7 @@ export async function GET() {
     })),
     ...['editorial-policy', 'sourcing-policy', 'corrections'].map((s) => ({
       loc: journalUrl(s),
-      lastmod: newest,
+      lastmod: s === 'corrections' ? registerDate : undefined,
       priority: '0.4',
     })),
   ];
@@ -52,8 +56,7 @@ export async function GET() {
 ${urls
   .map(
     (u) => `  <url>
-    <loc>${escapeXml(u.loc)}</loc>
-    <lastmod>${u.lastmod}</lastmod>
+    <loc>${escapeXml(u.loc)}</loc>${u.lastmod ? '\n    <lastmod>' + u.lastmod + '</lastmod>' : ''}
     <priority>${u.priority}</priority>
   </url>`,
   )

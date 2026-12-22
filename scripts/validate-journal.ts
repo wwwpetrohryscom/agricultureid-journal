@@ -27,6 +27,7 @@ import {
   SOURCE_TYPES,
   STATUSES,
 } from '../types/publication';
+import { isDataPage } from '../lib/entities';
 import { SITE } from '../lib/site';
 
 const errors: string[] = [];
@@ -219,6 +220,9 @@ async function main() {
     }
 
     /* -- links into the knowledge base --------------------------------------- */
+    for (const slug of p.related?.dataPages ?? []) {
+      if (!isDataPage(slug)) fail(at + ': unknown related data page ' + slug);
+    }
     for (const family of CHECKABLE) {
       for (const slug of p.related?.[family] ?? []) {
         if (!manifest[family]?.includes(slug))

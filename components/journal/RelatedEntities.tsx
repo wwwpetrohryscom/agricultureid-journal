@@ -1,6 +1,8 @@
 import type { RelatedEntities as Related } from '@/types/publication';
 import {
   ENTITY_FAMILY_LABEL,
+  DATA_PAGES,
+  isDataPage,
   entityPath,
   type EntityFamily,
 } from '@/lib/entities';
@@ -24,6 +26,7 @@ export function RelatedEntitiesPanel({ related }: { related?: Related }) {
     'authorities',
     'registries',
     'regulations',
+    'dataPages',
     'datasets',
     'tools',
     'countries',
@@ -59,7 +62,9 @@ export function RelatedEntitiesPanel({ related }: { related?: Related }) {
                     href={platformUrl(entityPath(f, slug))}
                     className="text-forest-700 hover:underline"
                   >
-                    {slug.replace(/-/g, ' ')}
+                    {f === 'dataPages' && isDataPage(slug)
+                      ? DATA_PAGES[slug].label
+                      : slug.replace(/-/g, ' ')}
                   </a>
                 </span>
               ))}
