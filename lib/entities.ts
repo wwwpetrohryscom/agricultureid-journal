@@ -13,6 +13,38 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'soybean-calendar': {
+    path: '/crop-calendars/soybean',
+    label: 'Soybean planting and harvest calendar',
+  },
+  'maize-calendar': {
+    path: '/crop-calendars/maize',
+    label: 'Maize (corn) planting and harvest calendar',
+  },
+  'rice-calendar': {
+    path: '/crop-calendars/rice',
+    label: 'Rice planting and harvest calendar',
+  },
+  'sorghum-calendar': {
+    path: '/crop-calendars/sorghum',
+    label: 'Sorghum planting and harvest calendar',
+  },
+  'sunflower-calendar': {
+    path: '/crop-calendars/sunflower',
+    label: 'Sunflower planting and harvest calendar',
+  },
+  'oilseed-rape-calendar': {
+    path: '/crop-calendars/oilseed-rape',
+    label: 'Oilseed rape (rapeseed) planting and harvest calendar',
+  },
+  'sugar-beet-calendar': {
+    path: '/crop-calendars/sugar-beet',
+    label: 'Sugar beet planting and harvest calendar',
+  },
+  'potato-calendar': {
+    path: '/crop-calendars/potato',
+    label: 'Potato planting and harvest calendar',
+  },
   'eastern-europe-producers': {
     path: '/compare/countries/eastern-europe-producers',
     label: 'Cereal production and yield in Eastern Europe',

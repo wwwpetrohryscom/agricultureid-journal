@@ -237,3 +237,40 @@ describe('Crop and country analyses', () => {
     );
   });
 });
+
+describe('Calendar analyses', () => {
+  it.each([
+    ['iowa-corn-soybean-fieldwork', 'maize', 'soybean', '36 percentage point'],
+    ['rice-sorghum-harvest-overlap', 'rice', 'sorghum', '29 days'],
+    [
+      'sunflower-rapeseed-zimbabwe-zambia',
+      'sunflower',
+      'oilseed-rape',
+      '61 days',
+    ],
+    [
+      'egypt-potato-sugar-beet-seasons',
+      'potato',
+      'sugar-beet',
+      '15 planting dates',
+    ],
+  ])('links %s to both original calendars', async (slug, a, b, answer) => {
+    const { entityPath } = await import('@/lib/entities');
+    const p = pubs.find((item) => item.slug === slug)!;
+    expect(isPublic(p)).toBe(true);
+    expect(p.publicationType).toBe('ANALYSIS');
+    expect(articleSchema(p)['@type']).toBe('Article');
+    expect(p.summary).toContain(answer);
+    expect(p.bodyHtml.match(/<table>/g)).toHaveLength(2);
+    expect(
+      p.sources?.some(
+        (s) =>
+          s.sourceType === 'INTERGOVERNMENTAL' ||
+          s.sourceType === 'STATISTICS_AGENCY',
+      ),
+    ).toBe(true);
+    expect(
+      p.related?.dataPages?.map((key) => entityPath('dataPages', key)),
+    ).toEqual(['/crop-calendars/' + a, '/crop-calendars/' + b]);
+  });
+});
