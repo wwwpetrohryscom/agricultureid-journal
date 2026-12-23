@@ -13,6 +13,190 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'australian-barley-yield-and-area': {
+    path: '/compare/regions/australian-barley-yield-and-area',
+    label: 'Barley in four Australian states',
+  },
+  'germany-regional-barley-yields': {
+    path: '/compare/regions/germany-regional-barley-yields',
+    label: 'Barley yields in four German states',
+  },
+  'aragon-castilla-leon-barley': {
+    path: '/compare/regions/aragon-castilla-leon-barley',
+    label: 'Aragon vs Castilla y León barley',
+  },
+  'canada-silage-corn-and-hay': {
+    path: '/compare/regions/canada-silage-corn-and-hay',
+    label: 'Silage corn in four Canadian provinces',
+  },
+  'california-wisconsin-corn-silage': {
+    path: '/compare/regions/california-wisconsin-corn-silage',
+    label: 'California vs Wisconsin corn silage',
+  },
+  'france-grain-maize-yields': {
+    path: '/compare/regions/france-grain-maize-yields',
+    label: 'Grain maize in three French regions',
+  },
+  'brazil-soybean-yields-and-maize-area': {
+    path: '/compare/regions/brazil-soybean-yields-and-maize-area',
+    label: 'Soybeans in three Brazilian states',
+  },
+  'parana-rio-grande-do-sul-maize': {
+    path: '/compare/regions/parana-rio-grande-do-sul-maize',
+    label: 'Paraná vs Rio Grande do Sul grain maize',
+  },
+  'karnataka-maharashtra-maize': {
+    path: '/compare/regions/karnataka-maharashtra-maize',
+    label: 'Karnataka vs Maharashtra maize',
+  },
+  'madhya-pradesh-punjab-rice': {
+    path: '/compare/regions/madhya-pradesh-punjab-rice',
+    label: 'Madhya Pradesh vs Punjab rice',
+  },
+  'italian-durum-wheat-specialization': {
+    path: '/compare/regions/italian-durum-wheat-specialization',
+    label: 'Durum wheat in Sicily, Lombardy and Emilia-Romagna',
+  },
+  'france-lublin-common-wheat-spelt': {
+    path: '/compare/regions/france-lublin-common-wheat-spelt',
+    label: 'Common wheat in northern France and Lublin',
+  },
+  'regional-queensland': {
+    path: '/countries/australia/regions/queensland',
+    label: 'Queensland agriculture',
+  },
+  'regional-south-australia': {
+    path: '/countries/australia/regions/south-australia',
+    label: 'South Australia agriculture',
+  },
+  'regional-tasmania': {
+    path: '/countries/australia/regions/tasmania',
+    label: 'Tasmania agriculture',
+  },
+  'regional-victoria': {
+    path: '/countries/australia/regions/victoria',
+    label: 'Victoria agriculture',
+  },
+  'regional-goias': {
+    path: '/countries/brazil/regions/goias',
+    label: 'Goiás agriculture',
+  },
+  'regional-mato-grosso': {
+    path: '/countries/brazil/regions/mato-grosso',
+    label: 'Mato Grosso agriculture',
+  },
+  'regional-minas-gerais': {
+    path: '/countries/brazil/regions/minas-gerais',
+    label: 'Minas Gerais agriculture',
+  },
+  'regional-parana': {
+    path: '/countries/brazil/regions/parana',
+    label: 'Paraná agriculture',
+  },
+  'regional-rio-grande-do-sul': {
+    path: '/countries/brazil/regions/rio-grande-do-sul',
+    label: 'Rio Grande do Sul agriculture',
+  },
+  'regional-british-columbia': {
+    path: '/countries/canada/regions/british-columbia',
+    label: 'British Columbia agriculture',
+  },
+  'regional-manitoba': {
+    path: '/countries/canada/regions/manitoba',
+    label: 'Manitoba agriculture',
+  },
+  'regional-ontario': {
+    path: '/countries/canada/regions/ontario',
+    label: 'Ontario agriculture',
+  },
+  'regional-quebec': {
+    path: '/countries/canada/regions/quebec',
+    label: 'Quebec agriculture',
+  },
+  'regional-centre-val-de-loire': {
+    path: '/countries/france/regions/centre-val-de-loire',
+    label: 'Centre-Val de Loire agriculture',
+  },
+  'regional-grand-est': {
+    path: '/countries/france/regions/grand-est',
+    label: 'Grand Est agriculture',
+  },
+  'regional-hauts-de-france': {
+    path: '/countries/france/regions/hauts-de-france',
+    label: 'Hauts-de-France agriculture',
+  },
+  'regional-normandie': {
+    path: '/countries/france/regions/normandie',
+    label: 'Normandie agriculture',
+  },
+  'regional-nouvelle-aquitaine': {
+    path: '/countries/france/regions/nouvelle-aquitaine',
+    label: 'Nouvelle-Aquitaine agriculture',
+  },
+  'regional-bavaria': {
+    path: '/countries/germany/regions/bavaria',
+    label: 'Bavaria agriculture',
+  },
+  'regional-lower-saxony': {
+    path: '/countries/germany/regions/lower-saxony',
+    label: 'Lower Saxony agriculture',
+  },
+  'regional-mecklenburg-vorpommern': {
+    path: '/countries/germany/regions/mecklenburg-vorpommern',
+    label: 'Mecklenburg-Vorpommern agriculture',
+  },
+  'regional-north-rhine-westphalia': {
+    path: '/countries/germany/regions/north-rhine-westphalia',
+    label: 'North Rhine-Westphalia agriculture',
+  },
+  'regional-karnataka': {
+    path: '/countries/india/regions/karnataka',
+    label: 'Karnataka agriculture',
+  },
+  'regional-madhya-pradesh': {
+    path: '/countries/india/regions/madhya-pradesh',
+    label: 'Madhya Pradesh agriculture',
+  },
+  'regional-maharashtra': {
+    path: '/countries/india/regions/maharashtra',
+    label: 'Maharashtra agriculture',
+  },
+  'regional-punjab': {
+    path: '/countries/india/regions/punjab',
+    label: 'Punjab agriculture',
+  },
+  'regional-emilia-romagna': {
+    path: '/countries/italy/regions/emilia-romagna',
+    label: 'Emilia-Romagna agriculture',
+  },
+  'regional-lombardy': {
+    path: '/countries/italy/regions/lombardy',
+    label: 'Lombardy agriculture',
+  },
+  'regional-sicily': {
+    path: '/countries/italy/regions/sicily',
+    label: 'Sicily agriculture',
+  },
+  'regional-lublin': {
+    path: '/countries/poland/regions/lublin',
+    label: 'Lublin agriculture',
+  },
+  'regional-aragon': {
+    path: '/countries/spain/regions/aragon',
+    label: 'Aragon agriculture',
+  },
+  'regional-castilla-y-leon': {
+    path: '/countries/spain/regions/castilla-y-leon',
+    label: 'Castilla y León agriculture',
+  },
+  'regional-california': {
+    path: '/countries/united-states/regions/california',
+    label: 'California agriculture',
+  },
+  'regional-wisconsin': {
+    path: '/countries/united-states/regions/wisconsin',
+    label: 'Wisconsin agriculture',
+  },
   'new-south-wales-western-australia-wheat': {
     path: '/compare/regions/new-south-wales-western-australia-wheat',
     label: 'New South Wales vs Western Australia wheat sales',
