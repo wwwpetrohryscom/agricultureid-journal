@@ -13,6 +13,89 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'maris-huntsman-cadenza': {
+    path: '/compare/cultivars/maris-huntsman-cadenza',
+    label: 'Maris Huntsman vs Cadenza wheat yields',
+  },
+  'maris-huntsman': {
+    path: '/cultivars/maris-huntsman',
+    label: 'Maris Huntsman profile',
+  },
+  'cadenza-wheat': {
+    path: '/cultivars/cadenza-wheat',
+    label: 'Cadenza profile',
+  },
+  'tme-419-tms-30572': {
+    path: '/compare/cultivars/tme-419-tms-30572',
+    label: 'TME 419 vs TMS 30572 cassava root yields',
+  },
+  'tme-419': { path: '/cultivars/tme-419', label: 'TME 419 profile' },
+  'tms-30572': { path: '/cultivars/tms-30572', label: 'TMS 30572 profile' },
+  'swarna-ir64-pusa-basmati': {
+    path: '/compare/cultivars/swarna-ir64-pusa-basmati',
+    label: 'Swarna vs IR64 vs Pusa Basmati 1 rice',
+  },
+  'swarna-rice': { path: '/cultivars/swarna-rice', label: 'Swarna profile' },
+  ir64: { path: '/cultivars/ir64', label: 'IR64 profile' },
+  basmati: { path: '/cultivars/basmati', label: 'Basmati rice group profile' },
+  'btx623-btx642-sorghum': {
+    path: '/compare/cultivars/btx623-btx642-sorghum',
+    label: 'BTx623 vs BTx642 sorghum flowering time',
+  },
+  'btx623-sorghum': {
+    path: '/cultivars/btx623-sorghum',
+    label: 'BTx623 profile',
+  },
+  'btx642-sorghum': {
+    path: '/cultivars/btx642-sorghum',
+    label: 'BTx642 (B35) profile',
+  },
+  'reids-yellow-dent-lancaster': {
+    path: '/compare/cultivars/reids-yellow-dent-lancaster',
+    label: 'Reid’s Yellow Dent vs Lancaster Sure Crop',
+  },
+  'reids-yellow-dent': {
+    path: '/cultivars/reids-yellow-dent',
+    label: 'Reid’s Yellow Dent profile',
+  },
+  'lancaster-sure-crop': {
+    path: '/cultivars/lancaster-sure-crop',
+    label: 'Lancaster Sure Crop profile',
+  },
+  'navy-pinto-kidney-seed-size': {
+    path: '/compare/cultivars/navy-pinto-kidney-seed-size',
+    label: 'Navy vs pinto vs red kidney bean seed size',
+  },
+  'navy-bean': {
+    path: '/cultivars/navy-bean',
+    label: 'Navy bean class profile',
+  },
+  'pinto-bean': {
+    path: '/cultivars/pinto-bean',
+    label: 'Pinto bean class profile',
+  },
+  'red-kidney-bean': {
+    path: '/cultivars/red-kidney-bean',
+    label: 'Red kidney bean class profile',
+  },
+  'acala-pima-fibre': {
+    path: '/compare/cultivars/acala-pima-fibre',
+    label: 'Acala vs Pima cotton fibre quality',
+  },
+  'acala-cotton': { path: '/cultivars/acala-cotton', label: 'Acala profile' },
+  'pima-cotton': { path: '/cultivars/pima-cotton', label: 'Pima profile' },
+  'concord-thompson-seedless': {
+    path: '/compare/cultivars/concord-thompson-seedless',
+    label: 'Concord vs Thompson Seedless grapes',
+  },
+  'concord-grape': {
+    path: '/cultivars/concord-grape',
+    label: 'Concord profile',
+  },
+  'thompson-seedless': {
+    path: '/cultivars/thompson-seedless',
+    label: 'Thompson Seedless profile',
+  },
   'shorthorn-jersey-milk-solids': {
     path: '/compare/breeds/shorthorn-jersey-milk-solids',
     label: 'Milking Shorthorn vs Jersey vs Brown Swiss',

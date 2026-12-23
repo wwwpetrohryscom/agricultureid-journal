@@ -325,3 +325,57 @@ describe('livestock analyses', () => {
     },
   );
 });
+describe('cultivar analyses', () => {
+  it.each([
+    [
+      'wheat-cassava-yield-treatments',
+      '4.9 tonnes',
+      'maris-huntsman-cadenza',
+      'tme-419-tms-30572',
+      4,
+    ],
+    [
+      'rice-panicles-sorghum-flowering',
+      '32.4 more',
+      'swarna-ir64-pusa-basmati',
+      'btx623-btx642-sorghum',
+      5,
+    ],
+    [
+      'maize-seed-sources-bean-classes',
+      '13 bushels',
+      'reids-yellow-dent-lancaster',
+      'navy-pinto-kidney-seed-size',
+      5,
+    ],
+    [
+      'cotton-fibre-grape-markets',
+      '0.14 inches',
+      'acala-pima-fibre',
+      'concord-thompson-seedless',
+      4,
+    ],
+  ] as const)(
+    'connects each comparison, source and profile for %s',
+    async (slug, result, first, second, count) => {
+      const { entityPath } = await import('@/lib/entities');
+      const p = pubs.find((item) => item.slug === slug)!;
+      expect(isPublic(p)).toBe(true);
+      expect(p.publicationType).toBe('ANALYSIS');
+      expect(p.section).toBe('crops');
+      expect(p.summary).toContain(result);
+      expect(p.bodyHtml.match(/<table>/g)).toHaveLength(2);
+      expect(new Set(p.sources?.map((s) => s.url)).size).toBeGreaterThanOrEqual(
+        2,
+      );
+      const links =
+        p.related?.dataPages?.map((key) => entityPath('dataPages', key)) ?? [];
+      expect(links.slice(0, 2)).toEqual(
+        [first, second].map((key) => '/compare/cultivars/' + key),
+      );
+      expect(links.filter((l) => l.startsWith('/cultivars/'))).toHaveLength(
+        count,
+      );
+    },
+  );
+});
