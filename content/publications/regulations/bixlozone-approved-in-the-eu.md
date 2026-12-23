@@ -35,7 +35,12 @@ sources:
     sourceType: GOVERNMENT
     accessedAt: '2026-08-27'
     supports: A plant protection product shall not be placed on the market or used unless it has been authorised in the member state concerned.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a document checklist separating EU substance dates from national product records.'
 related:
+  dataPages: ['pubcris-hse-product-registers']
   registries: []
 ---
 
@@ -89,3 +94,11 @@ matters most in regulatory reporting.
 
 A great deal of agricultural regulatory coverage reports consultations as
 decisions. Where an item here is a proposal, the page will say so above the text.
+
+## Which document belongs in a product file?
+
+A reader may encounter the regulation in a search for a particular commercial product. Begin by writing down the subject of the decision in the first column of the review sheet. In this case it is the active substance. Reserve separate columns for the member state, formulated product and national reference.
+
+If the product fields are blank, the file can still accurately describe the EU decision. A later national product record should carry its own dates and conditions. Copying the EU end date into the product column would create a deadline without evidence for that particular product. Refer to the competent national authority for the current entry.
+
+Related analysis · [How national records fit into EU agricultural databases](/journal/guides/national-records-and-eu-catalogues)

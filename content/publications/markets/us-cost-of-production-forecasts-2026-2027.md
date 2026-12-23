@@ -25,7 +25,17 @@ sources:
     sourceType: STATISTICS_AGENCY
     accessedAt: '2026-08-27'
     supports: Forecast total, operating and allocated overhead costs per planted acre for nine field crops, 2026 and 2027.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a hypothetical unit-cost calculation with separate planted and harvested acreage.'
 related:
+  dataPages:
+    [
+      'eu-variety-portal-french-catalogue',
+      'eurostat-faostat-crop-area',
+      'nass-eurostat-crop-production',
+    ]
   crops: [maize, wheat, soybean, rice, barley, oats, sorghum, cotton, groundnut]
 ---
 
@@ -83,3 +93,11 @@ Note also that the totals here are ERS's own. AgricultureID does not add the
 cost items up to produce one, because the source decides what belongs in a total
 and an independently computed total would disagree with it for definitional
 reasons that would read as a data error.
+
+## What changes when the denominator moves?
+
+A cost forecast per planted acre and a yield per harvested acre do not share the same area basis. In a hypothetical budget, 100 planted acres at $400 each imply $40,000 of costs. If 90 acres reach harvest and produce 50 units each, the total is 4,500 units. That gives about $8.89 per unit. Dividing $400 by 50 would give $8 and miss costs on the unharvested land.
+
+These figures illustrate the arithmetic and are separate from the USDA estimates above. Keep the forecast vintage and acreage definition beside the calculation. A later yield estimate can change the unit cost even when the original per-acre cost forecast stays fixed.
+
+Related analysis · [Why wheat yield changes when the area measure changes](/journal/guides/comparing-crop-area-and-output)

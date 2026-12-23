@@ -23,7 +23,12 @@ sources:
     sourceType: GOVERNMENT
     accessedAt: '2026-08-27'
     supports: Article 28(1) — a plant protection product shall not be placed on the market or used unless it has been authorised in the member state concerned.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a two-market example for identifying the correct official product record.'
 related:
+  dataPages: ['pesticide-labels-us-canada']
   registries: []
 ---
 
@@ -81,3 +86,11 @@ interval, the omitted buffer zone — and would be wrong while looking helpful.
 If you need to know whether you may use a product, the answer is in the national
 register, on the label, and nowhere else. AgricultureID's job is to tell you
 which register, and to be honest that it is not a substitute for it.
+
+## How to handle a name shared by two markets
+
+Consider an invoice with a brand name and a distributor’s address. The address identifies the commercial contact. The market where the buyer plans to receive the product is a separate field. Starting with the address alone can send the reviewer to the wrong register.
+
+Ask for a copy of the label intended for that market. Match the product identifier, holder and document date with the official entry. If the name is shared across two countries, keep two rows even when the supplier is the same. A conflict in identifiers is a reason to ask the issuing authority for clarification before drawing a conclusion.
+
+Related analysis · [Which pesticide label did the supplier send?](/journal/guides/reading-pesticide-label-histories)

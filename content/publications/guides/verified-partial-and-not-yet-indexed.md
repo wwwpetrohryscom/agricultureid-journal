@@ -14,7 +14,12 @@ keyPoints:
   - Absence in the corpus is a statement about the corpus, never about the world.
   - The commonest honest answer is "nobody has looked", and it is labelled as exactly that.
   - A source that was found and could not be read is a different gap from one that was never sought.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added an example of moving from incomplete evidence to a dated record.'
 related:
+  dataPages: ['eu-pesticides-france-ephy']
   datasets: []
 ---
 
@@ -78,3 +83,11 @@ only part of it that is useful.
 Absence in AgricultureID is always a statement about AgricultureID. Every
 coverage page says so in those words. A layer shown as not yet indexed means
 nobody has looked — and never that the thing is absent in the world.
+
+## What should change after a second search?
+
+A catalogue entry can change its coverage status without any change in the underlying product. Imagine that a reviewer found a public register in September but could only read its landing page. In December the individual record becomes accessible. The new evidence supports an update to the entry. It gives no reason to infer that registration began in December.
+
+A useful review log preserves the search term, the exact source, the date and the narrowest claim supported by the result. If the name has two possible matches, keep both references until a distinguishing identifier resolves them. A second reader should be able to see what evidence would close the gap.
+
+Related analysis · [How many records describe the same event?](/journal/guides/identifiers-reports-and-events)

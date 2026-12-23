@@ -27,7 +27,13 @@ sources:
     accessedAt: '2026-08-27'
     date: '2026-08-25'
     supports: Categorical drought area percentages by state for the map valid 25–31 August 2026.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a method for comparing this archived week with later observations without changing the original results.'
 related:
+  dataPages:
+    ['eppo-usda-plant-identifiers', 'ippc-woah-official-reports', 'koppen-dsb']
   countries: []
 ---
 
@@ -89,3 +95,11 @@ AgricultureID does not convert it into agricultural impact. Knowing that Oklahom
 was wholly in drought in this week establishes exposure. What that did to a
 particular crop depends on stage, soil moisture, irrigation and management, and
 the step from exposure to damage is the entire claim.
+
+## How to revisit this historical snapshot
+
+A reader comparing August with a later week should first retrieve the archived map for 25 August 2026. Preserve the state, the map date and the severity threshold. A later publication date on a commentary page does not move the underlying observation forward.
+
+For a crop exposure study, the next record to find is an acreage distribution for the same geography. Imagine two counties of equal land area, with most of the crop concentrated in one. A statewide land percentage gives each county the same weight. A crop exposure estimate would give more weight to the county where the crop is grown. Neither measure establishes realised losses.
+
+Related analysis · [Why wheat yield changes when the area measure changes](/journal/guides/comparing-crop-area-and-output)

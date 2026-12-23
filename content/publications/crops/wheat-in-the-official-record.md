@@ -30,7 +30,18 @@ sources:
     sourceType: INTERGOVERNMENTAL
     accessedAt: '2026-08-27'
     supports: Production, trade and producer price series for wheat by reporting country.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a worked example of matching wheat categories, scales and units.'
 related:
+  dataPages:
+    [
+      'eu-variety-portal-french-catalogue',
+      'eurostat-faostat-crop-area',
+      'nass-eurostat-crop-production',
+    ]
+  tools: [packaging-quantity-estimator]
   crops: [wheat]
   commodities: []
 ---
@@ -107,3 +118,11 @@ The canonical AgricultureID entry is where the crop itself is described. What th
 Journal can add is this: a sense of which question each source can actually
 answer, so that a figure quoted from one of them is quoted for the thing it
 measures.
+
+## How to reconcile two wheat rows
+
+Imagine an analyst matching wheat production with a national area table. One file groups all wheat together. The other gives durum, other wheat and a total. Adding all three rows counts each subcategory twice. Start by reproducing the total from the components, then retain one level for the comparison.
+
+Check the unit attached to each row. A production entry of 42 thousand tonnes and an area of 7 thousand hectares imply 6 tonnes per hectare if both cover the same crop and season. That ratio has no bearing on the identity of a variety or the market value of a shipment. Preserve the crop code and reporting period with the result.
+
+Related analysis · [Why wheat yield changes when the area measure changes](/journal/guides/comparing-crop-area-and-output)

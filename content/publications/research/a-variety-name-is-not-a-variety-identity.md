@@ -24,7 +24,12 @@ sources:
     sourceType: INTERGOVERNMENTAL
     accessedAt: '2026-08-27'
     supports: The requirement that a variety be designated by a denomination, and the framework within which denominations are unique.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added examples for documenting conflicting species and unresolved taxonomic matches.'
 related:
+  dataPages: ['pubcris-hse-product-registers']
   cultivars: []
 ---
 
@@ -92,3 +97,11 @@ not whether the name matches. It is which species the register says the entry is
 for. Where AgricultureID cannot answer that, it publishes no registration at all —
 128 of 251 candidate matches were discarded on this basis in an earlier pass, and
 the discard list is the part of that work we would defend hardest.
+
+## How to preserve a rejected match
+
+Suppose a national catalogue lists a denomination under a vegetable species and a second database returns the same spelling under a cereal. Store the two original names, the species attached to each and the source identifier. Record the reason for rejecting the link so that a later import cannot silently recreate it.
+
+A synonym introduces another possibility. Follow the synonym back to the accepted taxon and compare its rank with the national record. If one record identifies only a genus, keep the variety match unresolved. An exact string match can be a useful search clue even when the evidence falls short of a verified identity.
+
+Related analysis · [How national records fit into EU agricultural databases](/journal/guides/national-records-and-eu-catalogues)

@@ -1,3 +1,4 @@
+import { ReaderTools } from '@/components/ui/ReaderTools';
 import Link from 'next/link';
 import { Container } from '@/components/ui/Container';
 import { SITE, platformUrl } from '@/lib/site';
@@ -7,6 +8,7 @@ export function JournalFooter() {
   return (
     <footer className="mt-16 border-t border-ink-200 bg-parchment-50">
       <Container className="py-8">
+        <ReaderTools />
         <div className="grid gap-8 sm:grid-cols-3">
           <div>
             <p className="font-serif text-lg text-forest-900">{SITE.name}</p>

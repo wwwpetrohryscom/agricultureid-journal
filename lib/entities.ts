@@ -13,6 +13,54 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'pesticide-labels-us-canada': {
+    path: '/compare/registries/pesticide-labels-us-canada',
+    label: 'Pesticide label searches in the US and Canada',
+  },
+  'pubcris-hse-product-registers': {
+    path: '/compare/registries/pubcris-hse-product-registers',
+    label: 'Australia’s PubCRIS and the UK pesticides register',
+  },
+  'eu-pesticides-france-ephy': {
+    path: '/compare/registries/eu-pesticides-france-ephy',
+    label: 'EU Pesticides Database and France’s E-Phy',
+  },
+  'eu-variety-portal-french-catalogue': {
+    path: '/compare/registries/eu-variety-portal-french-catalogue',
+    label: 'EU Plant Variety Portal and the French catalogue',
+  },
+  'eppo-usda-plant-identifiers': {
+    path: '/compare/registries/eppo-usda-plant-identifiers',
+    label: 'EPPO codes and USDA PLANTS symbols',
+  },
+  'ippc-woah-official-reports': {
+    path: '/compare/registries/ippc-woah-official-reports',
+    label: 'IPPC and WOAH reporting systems',
+  },
+  'eurostat-faostat-crop-area': {
+    path: '/compare/registries/eurostat-faostat-crop-area',
+    label: 'Eurostat and FAOSTAT crop area statistics',
+  },
+  'nass-eurostat-crop-production': {
+    path: '/compare/registries/nass-eurostat-crop-production',
+    label: 'USDA Quick Stats and Eurostat crop production',
+  },
+  'koppen-dsb': {
+    path: '/agroecological-zones/koppen-dsb',
+    label: 'Dsb climate and crop planning',
+  },
+  'australia-offices': {
+    path: '/countries/australia/agricultural-authorities',
+    label: 'Australia agricultural authorities',
+  },
+  'canada-offices': {
+    path: '/countries/canada/agricultural-authorities',
+    label: 'Canada agricultural authorities',
+  },
+  'united-states-offices': {
+    path: '/countries/united-states/agricultural-authorities',
+    label: 'United States agricultural authorities',
+  },
   'argentina-agricultura': {
     path: '/agricultural-authorities/argentina-agricultura',
     label: 'Argentina agricultural authority',

@@ -24,7 +24,13 @@ sources:
     sourceType: GOVERNMENT
     accessedAt: '2026-08-27'
     supports: Categorical and cumulative statistic formats for drought severity area percentages.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a two-week example of reading nested severity categories.'
 related:
+  dataPages:
+    ['eppo-usda-plant-identifiers', 'ippc-woah-official-reports', 'koppen-dsb']
   countries: []
 ---
 
@@ -84,3 +90,11 @@ weighs several drought indicators together with reports from local observers. It
 is authoritative and it is a judgement — not an instrument reading and not a
 model output. Reporting it as a measurement overstates its precision; dismissing
 it as an opinion understates its standing. It is neither.
+
+## How to check a change between two weeks
+
+A field team wants to know whether the most severe part of a drought has expanded. Imagine that 35% of a county is in D2 or worse in both weeks. In week one, 10% is in D3 or worse. In week two, that figure rises to 18%. The footprint at D2 or worse is unchanged, while the D2-only share falls from 25% to 17%.
+
+To reproduce the calculation, keep the same county boundary and the same area measure. Subtract the D3-or-worse share from D2-or-worse in each week. A population percentage would answer a different question. Record the two map dates alongside the result so another reader can repeat the comparison.
+
+Related analysis · [Why wheat yield changes when the area measure changes](/journal/guides/comparing-crop-area-and-output)

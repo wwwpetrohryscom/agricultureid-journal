@@ -22,7 +22,12 @@ sources:
     sourceType: OFFICIAL_REGISTER
     accessedAt: '2026-08-27'
     supports: Union-level approval status of active substances, distinct from national product authorisations.
+dateModified: '2026-12-23'
+updateHistory:
+  - date: '2026-12-23'
+    note: 'Added a record-matching example and a distinction between document and access dates.'
 related:
+  dataPages: ['pesticide-labels-us-canada']
   registries: []
 ---
 
@@ -88,3 +93,11 @@ What the platform publishes is which register is authoritative for a country,
 what it contains, when a record was read, and a link to the record. The register
 is the answer. Our job is to be a reliable index of where the answer lives — and
 to be honest that an index is not the thing indexed.
+
+## How to document a label search
+
+For a reproducible check, keep three dates where available. Record when the authority issued the decision, the period it covers and the day you consulted the register. A recent download of an old PDF can otherwise look like a recent decision.
+
+Suppose a seller sends a scan of a label and a search returns three similar names. Transcribe the jurisdiction and registration number before selecting a candidate. If the number is missing, record the result as an unresolved match. A note explaining why the record remains open is more useful to the next reviewer than a blank status cell.
+
+Related analysis · [Which pesticide label did the supplier send?](/journal/guides/reading-pesticide-label-histories)
