@@ -13,6 +13,110 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'new-south-wales-western-australia-wheat': {
+    path: '/compare/regions/new-south-wales-western-australia-wheat',
+    label: 'New South Wales vs Western Australia wheat sales',
+  },
+  'alberta-saskatchewan-wheat': {
+    path: '/compare/regions/alberta-saskatchewan-wheat',
+    label: 'Alberta vs Saskatchewan wheat production',
+  },
+  'bahia-sao-paulo-oranges': {
+    path: '/compare/regions/bahia-sao-paulo-oranges',
+    label: 'Bahia vs São Paulo orange production',
+  },
+  'gujarat-uttar-pradesh-sugarcane': {
+    path: '/compare/regions/gujarat-uttar-pradesh-sugarcane',
+    label: 'Gujarat vs Uttar Pradesh sugarcane',
+  },
+  'bretagne-occitanie-cereals': {
+    path: '/compare/regions/bretagne-occitanie-cereals',
+    label: 'Bretagne vs Occitanie cereal production',
+  },
+  'baden-wurttemberg-schleswig-holstein-cereals': {
+    path: '/compare/regions/baden-wurttemberg-schleswig-holstein-cereals',
+    label: 'Baden-Württemberg vs Schleswig-Holstein cereals',
+  },
+  'greater-poland-mazovia-cereals': {
+    path: '/compare/regions/greater-poland-mazovia-cereals',
+    label: 'Greater Poland vs Mazovia grain harvests',
+  },
+  'italy-spain-regional-cereals': {
+    path: '/compare/regions/italy-spain-regional-cereals',
+    label: 'Cereal potential in four regions of Italy and Spain',
+  },
+  'regional-new-south-wales': {
+    path: '/countries/australia/regions/new-south-wales',
+    label: 'New South Wales agriculture',
+  },
+  'regional-western-australia': {
+    path: '/countries/australia/regions/western-australia',
+    label: 'Western Australia agriculture',
+  },
+  'regional-alberta': {
+    path: '/countries/canada/regions/alberta',
+    label: 'Alberta agriculture',
+  },
+  'regional-saskatchewan': {
+    path: '/countries/canada/regions/saskatchewan',
+    label: 'Saskatchewan agriculture',
+  },
+  'regional-bahia': {
+    path: '/countries/brazil/regions/bahia',
+    label: 'Bahia agriculture',
+  },
+  'regional-sao-paulo': {
+    path: '/countries/brazil/regions/sao-paulo',
+    label: 'São Paulo agriculture',
+  },
+  'regional-gujarat': {
+    path: '/countries/india/regions/gujarat',
+    label: 'Gujarat agriculture',
+  },
+  'regional-uttar-pradesh': {
+    path: '/countries/india/regions/uttar-pradesh',
+    label: 'Uttar Pradesh agriculture',
+  },
+  'regional-bretagne': {
+    path: '/countries/france/regions/bretagne',
+    label: 'Bretagne agriculture',
+  },
+  'regional-occitanie': {
+    path: '/countries/france/regions/occitanie',
+    label: 'Occitanie agriculture',
+  },
+  'regional-baden-wurttemberg': {
+    path: '/countries/germany/regions/baden-wurttemberg',
+    label: 'Baden-Württemberg agriculture',
+  },
+  'regional-schleswig-holstein': {
+    path: '/countries/germany/regions/schleswig-holstein',
+    label: 'Schleswig-Holstein agriculture',
+  },
+  'regional-greater-poland': {
+    path: '/countries/poland/regions/greater-poland',
+    label: 'Greater Poland agriculture',
+  },
+  'regional-mazovia': {
+    path: '/countries/poland/regions/mazovia',
+    label: 'Mazovia agriculture',
+  },
+  'regional-apulia': {
+    path: '/countries/italy/regions/apulia',
+    label: 'Apulia agriculture',
+  },
+  'regional-veneto': {
+    path: '/countries/italy/regions/veneto',
+    label: 'Veneto agriculture',
+  },
+  'regional-andalusia': {
+    path: '/countries/spain/regions/andalusia',
+    label: 'Andalusia agriculture',
+  },
+  'regional-castilla-la-mancha': {
+    path: '/countries/spain/regions/castilla-la-mancha',
+    label: 'Castilla-La Mancha agriculture',
+  },
   'pesticide-labels-us-canada': {
     path: '/compare/registries/pesticide-labels-us-canada',
     label: 'Pesticide label searches in the US and Canada',
