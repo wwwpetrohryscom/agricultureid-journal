@@ -13,6 +13,142 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'okra-peppers-nepal-jordan-pakistan': {
+    path: '/compare/seasons/okra-peppers-nepal-jordan-pakistan',
+    label: 'Okra and sweet pepper in Nepal, Jordan and Pakistan',
+  },
+  'okra-calendar': {
+    path: '/crop-calendars/okra',
+    label: 'Okra calendar',
+  },
+  'sweet-pepper-calendar': {
+    path: '/crop-calendars/sweet-pepper',
+    label: 'Sweet pepper calendar',
+  },
+  'yardlong-bean-calendar': {
+    path: '/crop-calendars/yardlong-bean',
+    label: 'Yardlong bean calendar',
+  },
+  'bottle-gourd-bangladesh-egypt-mauritius': {
+    path: '/compare/seasons/bottle-gourd-bangladesh-egypt-mauritius',
+    label: 'Bottle gourd in Bangladesh, Egypt and Mauritius',
+  },
+  'bottle-gourd-calendar': {
+    path: '/crop-calendars/bottle-gourd',
+    label: 'Bottle gourd calendar',
+  },
+  'spinach-jordan-nepal-korea': {
+    path: '/compare/seasons/spinach-jordan-nepal-korea',
+    label: 'Spinach in Jordan and Nepal with two cabbage calendars',
+  },
+  'spinach-calendar': {
+    path: '/crop-calendars/spinach',
+    label: 'Spinach calendar',
+  },
+  'chinese-cabbage-calendar': {
+    path: '/crop-calendars/chinese-cabbage',
+    label: 'Chinese cabbage calendar',
+  },
+  'kohlrabi-calendar': {
+    path: '/crop-calendars/kohlrabi',
+    label: 'Kohlrabi calendar',
+  },
+  'sesame-nepal-pakistan-ethiopia-sudan': {
+    path: '/compare/seasons/sesame-nepal-pakistan-ethiopia-sudan',
+    label: 'Sesame from the Terai to Central Punjab and northeast Africa',
+  },
+  'sesame-calendar': {
+    path: '/crop-calendars/sesame',
+    label: 'Sesame calendar',
+  },
+  'castor-bean-morocco-pakistan-zambia': {
+    path: '/compare/seasons/castor-bean-morocco-pakistan-zambia',
+    label: 'Castor bean in Morocco, Pakistan, Zambia and Zimbabwe',
+  },
+  'castor-bean-calendar': {
+    path: '/crop-calendars/castor-bean',
+    label: 'Castor bean calendar',
+  },
+  'rye-egypt-morocco-chile-kyrgyzstan': {
+    path: '/compare/seasons/rye-egypt-morocco-chile-kyrgyzstan',
+    label: 'Rye in Egypt, Morocco, Kyrgyzstan and Chile',
+  },
+  'rye-calendar': {
+    path: '/crop-calendars/rye',
+    label: 'Rye calendar',
+  },
+  'taro-bangladesh-cameroon-nepal': {
+    path: '/compare/seasons/taro-bangladesh-cameroon-nepal',
+    label: 'Taro in Bangladesh, Cameroon and Nepal',
+  },
+  'taro-calendar': {
+    path: '/crop-calendars/taro',
+    label: 'Taro calendar',
+  },
+  'lablab-kenya-myanmar-cabo-verde': {
+    path: '/compare/seasons/lablab-kenya-myanmar-cabo-verde',
+    label: 'Lablab in Kenya, Myanmar and Cabo Verde with rice bean',
+  },
+  'lablab-calendar': {
+    path: '/crop-calendars/lablab',
+    label: 'Lablab calendar',
+  },
+  'rice-bean-calendar': {
+    path: '/crop-calendars/rice-bean',
+    label: 'Rice bean calendar',
+  },
+  'grass-pea-nepal-ethiopia-guar-pakistan': {
+    path: '/compare/seasons/grass-pea-nepal-ethiopia-guar-pakistan',
+    label: 'Grass pea in Ethiopia and Nepal with guar in Pakistan',
+  },
+  'grass-pea-calendar': {
+    path: '/crop-calendars/grass-pea',
+    label: 'Grass pea calendar',
+  },
+  'guar-calendar': {
+    path: '/crop-calendars/guar',
+    label: 'Guar calendar',
+  },
+  'banana-coconut-harvest-windows': {
+    path: '/compare/seasons/banana-coconut-harvest-windows',
+    label: 'Banana and coconut harvests across tropical regions',
+  },
+  'banana-calendar': {
+    path: '/crop-calendars/banana',
+    label: 'Banana calendar',
+  },
+  'coconut-calendar': {
+    path: '/crop-calendars/coconut',
+    label: 'Coconut calendar',
+  },
+  'avocado-papaya-madagascar-timor-leste': {
+    path: '/compare/seasons/avocado-papaya-madagascar-timor-leste',
+    label: 'Avocado and papaya in Madagascar, Chile, Mauritius and Timor-Leste',
+  },
+  'avocado-calendar': {
+    path: '/crop-calendars/avocado',
+    label: 'Avocado calendar',
+  },
+  'papaya-calendar': {
+    path: '/crop-calendars/papaya',
+    label: 'Papaya calendar',
+  },
+  'citrus-date-palm-calendar-limits': {
+    path: '/compare/seasons/citrus-date-palm-calendar-limits',
+    label: 'Citrus and date palm across five growing zones',
+  },
+  'citrus-calendar': {
+    path: '/crop-calendars/citrus',
+    label: 'Citrus calendar',
+  },
+  'date-palm-calendar': {
+    path: '/crop-calendars/date-palm',
+    label: 'Date palm calendar',
+  },
+  'crop-season-comparison-explorer': {
+    path: '/crop-season-comparison-explorer',
+    label: 'Crop Season Comparison Explorer',
+  },
   'finger-and-foxtail-millet': {
     path: '/compare/seasons/finger-and-foxtail-millet',
     label: 'Finger and foxtail millet seasons in Africa and Asia',
