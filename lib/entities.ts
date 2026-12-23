@@ -13,6 +13,158 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'egypt-delta-herbs': {
+    path: '/compare/seasons/egypt-delta-herbs',
+    label: 'Dill, black cumin, parsley and purslane in Egypt',
+  },
+  'dill-calendar': {
+    path: '/crop-calendars/dill',
+    label: 'Dill calendar',
+  },
+  'black-cumin-calendar': {
+    path: '/crop-calendars/black-cumin',
+    label: 'Black cumin calendar',
+  },
+  'parsley-calendar': {
+    path: '/crop-calendars/parsley',
+    label: 'Parsley calendar',
+  },
+  'purslane-calendar': {
+    path: '/crop-calendars/purslane',
+    label: 'Purslane calendar',
+  },
+  'algeria-fennel-strawberry': {
+    path: '/compare/seasons/algeria-fennel-strawberry',
+    label: 'Fennel and strawberry seasons on Algeria’s coast',
+  },
+  'fennel-calendar': {
+    path: '/crop-calendars/fennel',
+    label: 'Fennel calendar',
+  },
+  'strawberry-calendar': {
+    path: '/crop-calendars/strawberry',
+    label: 'Strawberry calendar',
+  },
+  'north-korea-welsh-onion-tobacco': {
+    path: '/compare/seasons/north-korea-welsh-onion-tobacco',
+    label: 'Welsh onion and tobacco on North Korea’s east coast',
+  },
+  'tobacco-calendar': {
+    path: '/crop-calendars/tobacco',
+    label: 'Tobacco calendar',
+  },
+  'welsh-onion-calendar': {
+    path: '/crop-calendars/welsh-onion',
+    label: 'Welsh onion calendar',
+  },
+  'timor-leste-lowland-harvests': {
+    path: '/compare/seasons/timor-leste-lowland-harvests',
+    label: 'Arrowroot, jackfruit and two spinaches in Timor-Leste',
+  },
+  'jackfruit-calendar': {
+    path: '/crop-calendars/jackfruit',
+    label: 'Jackfruit calendar',
+  },
+  'water-spinach-calendar': {
+    path: '/crop-calendars/water-spinach',
+    label: 'Water spinach calendar',
+  },
+  'arrowroot-calendar': {
+    path: '/crop-calendars/arrowroot',
+    label: 'Arrowroot calendar',
+  },
+  'malabar-spinach-calendar': {
+    path: '/crop-calendars/malabar-spinach',
+    label: 'Malabar spinach calendar',
+  },
+  'nepal-turmeric-niger-seed': {
+    path: '/compare/seasons/nepal-turmeric-niger-seed',
+    label: 'Turmeric and niger seed harvests in Nepal',
+  },
+  'turmeric-calendar': {
+    path: '/crop-calendars/turmeric',
+    label: 'Turmeric calendar',
+  },
+  'niger-seed-calendar': {
+    path: '/crop-calendars/niger-seed',
+    label: 'Niger seed calendar',
+  },
+  'ethiopia-safflower-niger-seed': {
+    path: '/compare/seasons/ethiopia-safflower-niger-seed',
+    label: 'Two safflower and niger seed seasons in Ethiopia',
+  },
+  'safflower-calendar': {
+    path: '/crop-calendars/safflower',
+    label: 'Safflower calendar',
+  },
+  'liberia-cocoa-coffee-oil-palm': {
+    path: '/compare/seasons/liberia-cocoa-coffee-oil-palm',
+    label: 'Cocoa, coffee and oil palm planting in Liberia',
+  },
+  'cocoa-calendar': {
+    path: '/crop-calendars/cocoa',
+    label: 'Cocoa calendar',
+  },
+  'coffee-calendar': {
+    path: '/crop-calendars/coffee',
+    label: 'Coffee calendar',
+  },
+  'oil-palm-calendar': {
+    path: '/crop-calendars/oil-palm',
+    label: 'Oil palm calendar',
+  },
+  'gabon-pepper-welsh-onion': {
+    path: '/compare/seasons/gabon-pepper-welsh-onion',
+    label: 'Black pepper and two Welsh onion seasons in Gabon',
+  },
+  'black-pepper-calendar': {
+    path: '/crop-calendars/black-pepper',
+    label: 'Black pepper calendar',
+  },
+  'mauritius-lychee-asparagus': {
+    path: '/compare/seasons/mauritius-lychee-asparagus',
+    label: 'Lychee and asparagus calendars in Mauritius',
+  },
+  'lychee-calendar': {
+    path: '/crop-calendars/lychee',
+    label: 'Lychee calendar',
+  },
+  'asparagus-calendar': {
+    path: '/crop-calendars/asparagus',
+    label: 'Asparagus calendar',
+  },
+  'jordan-highland-fruit': {
+    path: '/compare/seasons/jordan-highland-fruit',
+    label: 'Guava, fig and pomegranate in Jordan’s Northern Highlands',
+  },
+  'guava-calendar': {
+    path: '/crop-calendars/guava',
+    label: 'Guava calendar',
+  },
+  'pomegranate-calendar': {
+    path: '/crop-calendars/pomegranate',
+    label: 'Pomegranate calendar',
+  },
+  'fig-calendar': {
+    path: '/crop-calendars/fig',
+    label: 'Fig calendar',
+  },
+  'eritrea-hazelnut-highland-lowland': {
+    path: '/compare/seasons/eritrea-hazelnut-highland-lowland',
+    label: 'Highland and lowland hazelnut harvests in Eritrea',
+  },
+  'hazelnut-calendar': {
+    path: '/crop-calendars/hazelnut',
+    label: 'Hazelnut calendar',
+  },
+  'equatorial-guinea-mango': {
+    path: '/compare/seasons/equatorial-guinea-mango',
+    label: 'Island and mainland mango seasons in Equatorial Guinea',
+  },
+  'mango-calendar': {
+    path: '/crop-calendars/mango',
+    label: 'Mango calendar',
+  },
   'corn-grain-iowa-illinois-indiana': {
     path: '/compare/regions/corn-grain-iowa-illinois-indiana',
     label: 'Corn grain yields in Iowa, Illinois and Indiana',
