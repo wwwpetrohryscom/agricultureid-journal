@@ -274,3 +274,54 @@ describe('Calendar analyses', () => {
     ).toEqual(['/crop-calendars/' + a, '/crop-calendars/' + b]);
   });
 });
+
+describe('livestock analyses', () => {
+  it.each([
+    [
+      'milk-volume-and-component-yield',
+      '291 lb',
+      'shorthorn-jersey-milk-solids',
+      'lamancha-nigerian-dwarf-milk',
+    ],
+    [
+      'weaning-weight-and-herd-output',
+      '10.3 kg',
+      'boer-kiko-weaning',
+      'calf-weaning-sires',
+    ],
+    [
+      'carcass-weight-and-dressing-percentage',
+      '72.3 lb',
+      'lamb-sire-carcass-yield',
+      'pig-gain-and-backfat',
+    ],
+    [
+      'egg-and-fleece-ranges',
+      '5 kg',
+      'longwool-fleece-ranges',
+      'heritage-hen-egg-output',
+    ],
+  ])(
+    'publishes the supporting comparisons and sources for %s',
+    async (slug, figure, a, b) => {
+      const { entityPath } = await import('@/lib/entities');
+      const p = pubs.find((item) => item.slug === slug)!;
+      expect(isPublic(p)).toBe(true);
+      expect(p.section).toBe('livestock');
+      expect(p.publicationType).toBe('ANALYSIS');
+      expect(p.summary).toContain(figure);
+      expect(p.bodyHtml.match(/<table>/g)).toHaveLength(2);
+      expect(new Set(p.sources?.map((s) => s.url)).size).toBeGreaterThanOrEqual(
+        2,
+      );
+      const paths =
+        p.related?.dataPages?.map((key) => entityPath('dataPages', key)) ?? [];
+      expect(paths.slice(0, 2)).toEqual(
+        [a, b].map((key) => '/compare/breeds/' + key),
+      );
+      expect(paths.filter((path) => path.startsWith('/breeds/'))).toHaveLength(
+        4,
+      );
+    },
+  );
+});

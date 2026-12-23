@@ -13,6 +13,87 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'shorthorn-jersey-milk-solids': {
+    path: '/compare/breeds/shorthorn-jersey-milk-solids',
+    label: 'Milking Shorthorn vs Jersey vs Brown Swiss',
+  },
+  'dairy-shorthorn': {
+    path: '/breeds/dairy-shorthorn',
+    label: 'Milking Shorthorn breed profile',
+  },
+  'jersey-cattle': {
+    path: '/breeds/jersey-cattle',
+    label: 'Jersey breed profile',
+  },
+  'lamancha-nigerian-dwarf-milk': {
+    path: '/compare/breeds/lamancha-nigerian-dwarf-milk',
+    label: 'LaMancha vs Nigerian Dwarf vs Toggenburg milk',
+  },
+  'lamancha-goat': {
+    path: '/breeds/lamancha-goat',
+    label: 'LaMancha breed profile',
+  },
+  'nigerian-dwarf': {
+    path: '/breeds/nigerian-dwarf',
+    label: 'Nigerian Dwarf breed profile',
+  },
+  'boer-kiko-weaning': {
+    path: '/compare/breeds/boer-kiko-weaning',
+    label: 'Boer vs Kiko kid weight weaned per doe',
+  },
+  'boer-goat': { path: '/breeds/boer-goat', label: 'Boer breed profile' },
+  kiko: { path: '/breeds/kiko', label: 'Kiko breed profile' },
+  'calf-weaning-sires': {
+    path: '/compare/breeds/calf-weaning-sires',
+    label: 'Simmental vs Angus vs Charolais calf weights',
+  },
+  simmental: { path: '/breeds/simmental', label: 'Simmental breed profile' },
+  'aberdeen-angus': {
+    path: '/breeds/aberdeen-angus',
+    label: 'Angus breed profile',
+  },
+  'lamb-sire-carcass-yield': {
+    path: '/compare/breeds/lamb-sire-carcass-yield',
+    label: 'Dorper vs Katahdin vs Suffolk lamb carcasses',
+  },
+  dorper: { path: '/breeds/dorper', label: 'Dorper breed profile' },
+  katahdin: { path: '/breeds/katahdin', label: 'Katahdin breed profile' },
+  'pig-gain-and-backfat': {
+    path: '/compare/breeds/pig-gain-and-backfat',
+    label: 'Berkshire vs Landrace vs Duroc growth',
+  },
+  'berkshire-pig': {
+    path: '/breeds/berkshire-pig',
+    label: 'Berkshire breed profile',
+  },
+  'landrace-pig': {
+    path: '/breeds/landrace-pig',
+    label: 'Landrace breed profile',
+  },
+  'longwool-fleece-ranges': {
+    path: '/compare/breeds/longwool-fleece-ranges',
+    label: 'Lincoln Longwool vs Romney vs Border Leicester',
+  },
+  'lincoln-longwool': {
+    path: '/breeds/lincoln-longwool',
+    label: 'Lincoln Longwool breed profile',
+  },
+  'romney-sheep': {
+    path: '/breeds/romney-sheep',
+    label: 'Romney breed profile',
+  },
+  'heritage-hen-egg-output': {
+    path: '/compare/breeds/heritage-hen-egg-output',
+    label: 'Plymouth Rock vs New Hampshire vs Sussex eggs',
+  },
+  'plymouth-rock': {
+    path: '/breeds/plymouth-rock',
+    label: 'Plymouth Rock breed profile',
+  },
+  'new-hampshire-chicken': {
+    path: '/breeds/new-hampshire-chicken',
+    label: 'New Hampshire breed profile',
+  },
   'soybean-calendar': {
     path: '/crop-calendars/soybean',
     label: 'Soybean planting and harvest calendar',
