@@ -13,6 +13,74 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'maize-colombia-zimbabwe': {
+    path: '/compare/seasons/maize-colombia-zimbabwe',
+    label: 'Maize harvests in Colombia and Zimbabwe',
+  },
+  'rice-egypt-pakistan': {
+    path: '/compare/seasons/rice-egypt-pakistan',
+    label: 'Rice harvests in Egypt and Pakistan',
+  },
+  'sorghum-eritrea-djibouti': {
+    path: '/compare/seasons/sorghum-eritrea-djibouti',
+    label: 'Sorghum across New Year in Eritrea and Djibouti',
+  },
+  'bread-wheat-nepal-jordan': {
+    path: '/compare/seasons/bread-wheat-nepal-jordan',
+    label: 'Bread wheat in Nepal and Jordan',
+  },
+  'sunflower-mali-myanmar-eswatini-morocco': {
+    path: '/compare/seasons/sunflower-mali-myanmar-eswatini-morocco',
+    label: 'Sunflower in Mali, Myanmar, Eswatini and Morocco',
+  },
+  'soybean-sierra-leone-kenya-zimbabwe': {
+    path: '/compare/seasons/soybean-sierra-leone-kenya-zimbabwe',
+    label: 'Soybean in Sierra Leone, Kenya and Zimbabwe',
+  },
+  'sesame-somalia-tanzania-kenya': {
+    path: '/compare/seasons/sesame-somalia-tanzania-kenya',
+    label: 'Sesame in Somalia, Tanzania and Kenya',
+  },
+  'groundnut-liberia-guinea': {
+    path: '/compare/seasons/groundnut-liberia-guinea',
+    label: 'Groundnut in Liberia and Guinea',
+  },
+  'potato-eritrea-myanmar-niger': {
+    path: '/compare/seasons/potato-eritrea-myanmar-niger',
+    label: 'Potato harvests in Eritrea, Myanmar and Niger',
+  },
+  'yam-equatorial-guinea-cote-divoire': {
+    path: '/compare/seasons/yam-equatorial-guinea-cote-divoire',
+    label: 'Yam in Equatorial Guinea and Côte d’Ivoire',
+  },
+  'onion-chile-sudan': {
+    path: '/compare/seasons/onion-chile-sudan',
+    label: 'Onions in Chile and Sudan',
+  },
+  'garlic-uganda-morocco-ethiopia': {
+    path: '/compare/seasons/garlic-uganda-morocco-ethiopia',
+    label: 'Garlic in Uganda, Morocco and Ethiopia',
+  },
+  'tomato-togo-chad': {
+    path: '/compare/seasons/tomato-togo-chad',
+    label: 'Tomatoes across November and December in Togo and Chad',
+  },
+  'watermelon-egypt-mauritania': {
+    path: '/compare/seasons/watermelon-egypt-mauritania',
+    label: 'Watermelon in Egypt and Mauritania',
+  },
+  'cucumber-north-korea-cabo-verde': {
+    path: '/compare/seasons/cucumber-north-korea-cabo-verde',
+    label: 'Cucumber in North Korea and Cabo Verde',
+  },
+  'cabbage-tanzania-nepal': {
+    path: '/compare/seasons/cabbage-tanzania-nepal',
+    label: 'Cabbage in Tanzania and Nepal',
+  },
+  'global-crop-supply-calendar': {
+    path: '/global-crop-supply-calendar',
+    label: 'Global Crop Supply Calendar',
+  },
   'bread-wheat-july-ethiopia-ecuador-burundi': {
     path: '/compare/seasons/bread-wheat-july-ethiopia-ecuador-burundi',
     label: 'July bread wheat in Ethiopia, Ecuador and Burundi',

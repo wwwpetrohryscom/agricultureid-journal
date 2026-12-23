@@ -2,11 +2,12 @@
 slug: 'spice-harvests-and-the-length-of-a-season'
 title: 'The difference between six shared dates and a whole harvest'
 subtitle: 'How to read short and long calendar windows when comparing herbs and vegetables'
-description: 'Count the harvest dates shared by cumin, coriander, ginger and leafy crops across zones in Egypt, Nepal and other countries, including a missing cardamom entry.'
+description: 'Count shared harvest dates for cumin, coriander, ginger and leafy crops across zones in Egypt and Nepal, including two cardamom plantings with one harvest window.'
 section: 'data'
 publicationType: 'ANALYSIS'
 status: 'PUBLISHED'
 datePublished: '2026-12-23'
+dateModified: '2026-12-23'
 publishedTimeUtc: '18:27:56'
 authors: ['agricultureid-data']
 tags: ['cumin', 'coriander', 'ginger', 'cardamom', 'seasonality']
@@ -26,7 +27,7 @@ keyPoints:
   [
     'The Egyptian and Nepalese cumin entries meet from April 10 to 15.',
     'Ginger harvest dates in three zones coincide during the first half of December.',
-    'The second Nepalese cardamom planting has no reported harvest dates.',
+    'Both hill cardamom seasons in Nepal share one harvest day with ginger.',
   ]
 sources:
   - id: source-fao
@@ -50,6 +51,13 @@ sources:
     accessedAt: '2026-12-23'
     url: https://github.com/wwwpetrohryscom/agricultureid/blob/b614201dbd2e502348d426fecee11a546b38e1a3/data/calendars/fao.ts
     supports: 'Planting and harvest records for BGD001, CHL002, CHL003, CMR002, EGY001, EGY007, GIN001, MAR002, NPL001, NPL002, TJK008. The date counts and comparisons are AgricultureID calculations.'
+  - id: source-sessions
+    title: FAO Crop Calendar local seasons
+    organization: Food and Agriculture Organization of the United Nations
+    sourceType: INTERGOVERNMENTAL
+    accessedAt: '2026-12-23'
+    url: https://api-cropcalendar.apps.fao.org/
+    supports: Paired sowing and harvest dates for the same crop and zone, checked against the aggregate table.
 related:
   dataPages:
     [
@@ -95,13 +103,17 @@ The last comparison changes if the crop name changes. Delta caraway runs April 1
 
 The last opening is December 1 in Cameroon. The first closing is December 15 in Nepal. That gives fifteen dates in all three zones. A buyer looking only at Nepal and Guinea would see 26.
 
-In the same Nepalese hills, the first cardamom harvest closes October 15. A second planting opens that day, but its harvest is unreported. Excluding that incomplete comparison is more informative than treating it as zero.
+In the same Nepalese hills, both cardamom entries show a September 15 to October 15 harvest. A second planting opens on the last day of that interval. Both records meet ginger on October 15. Counting the two meetings as two different days would overstate the time available.
 
 ## Test the rule on vegetables
 
 All 91 dates of the Terai chard harvest fall inside the Chilean Mediterranean entry. For celery in Chile’s arid zone and Tajikistan’s central slopes, just 22 dates coincide. A harvest calendar counts calendar positions. Even complete coverage of a shorter window does not imply matching daily quantities.
 
 These examples use inclusive endpoints, a 365-day year and zone entries updated between 2020 and 2025. Keep the two original windows alongside any percentage so the reader can see which question it answers.
+
+## Calendar update
+
+On December 23, 2026, we checked the FAO activity export against the local season records. The second Nepalese cardamom harvest dates previously left open in this article are now confirmed by the matching [FAO Crop Calendar entry](https://api-cropcalendar.apps.fao.org/). The counts above use the revised dates.
 
 ## Further reading
 

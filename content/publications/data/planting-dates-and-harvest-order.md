@@ -7,6 +7,7 @@ section: 'data'
 publicationType: 'ANALYSIS'
 status: 'PUBLISHED'
 datePublished: '2026-12-23'
+dateModified: '2026-12-23'
 publishedTimeUtc: '20:07:36'
 authors: ['agricultureid-data']
 tags: ['Cotton', 'Durum wheat', 'Oilseeds', 'Planting dates']
@@ -27,7 +28,7 @@ keyPoints:
   [
     'The two selected cotton zones share 31 planting dates and zero harvest dates.',
     'The selected durum wheat records share 51 harvest dates despite separate planting periods.',
-    'Missing fenugreek sowing dates leave the planting comparison unresolved.',
+    'The second Terai fenugreek season shares 62 planting days and 32 harvest days with local mustard.',
   ]
 sources:
   - id: source-fao
@@ -51,6 +52,13 @@ sources:
     accessedAt: '2026-12-23'
     url: https://github.com/wwwpetrohryscom/agricultureid/blob/08b0f6b24b2a86cde87f2f749576c25eae492c3c/data/calendars/fao.ts
     supports: 'Planting and harvest records for AZE001, AZE004, BGD001, DZA001, ERI003, ETH003, ETH006, MMR006, NPL001, PAK004, SEN004. The date counts and comparisons are AgricultureID calculations.'
+  - id: source-sessions
+    title: FAO Crop Calendar local seasons
+    organization: Food and Agriculture Organization of the United Nations
+    sourceType: INTERGOVERNMENTAL
+    accessedAt: '2026-12-23'
+    url: https://api-cropcalendar.apps.fao.org/
+    supports: Paired sowing and harvest dates for the same crop and zone, checked against the aggregate table.
 related:
   dataPages:
     [
@@ -90,13 +98,17 @@ The first durum season in Ethiopia’s sub-moist zone and the Algerian littoral 
 
 Emmer in the humid zone of Ethiopia has a shorter harvest from June 25 to July 20. All 26 dates fit the durum period above. The crop and zone both change. The comparison tells a miller which dates to investigate, while a decision on grain suitability requires separate specifications.
 
-## Check the crop form and missing fields
+## Check the crop form and season
 
 The Eritrean record labelled flax has an October to November harvest. Ethiopia’s oil flax entry covers those months in full. The more specific label matters for an oilseed enquiry. Ask which form the general record represents before relying on the overlap.
 
-For mustard the Terai and the Bangladesh piedmont share 16 planting days, and their harvest dates do not cross. The second Terai fenugreek season supplies harvest dates but lacks a sowing range. Against Terai mustard, this gives 32 shared harvest dates and an unknown planting result.
+For mustard the Terai and the Bangladesh piedmont share 16 planting days, and their harvest dates do not cross. The second Terai fenugreek sowing spans October 15 to December 15. All 62 dates coincide with local mustard sowing. The two harvests have 32 dates in common.
 
 Each of these calculations uses the reported field windows. Subtracting a regional sowing date from a regional harvest date would mix separate observations. Establishing time to maturity would require dates linked to the same planting and stand.
+
+## Calendar update
+
+On December 23, 2026, we checked the FAO activity export against the local season records. The second Terai fenugreek sowing dates previously left open in this article are now confirmed by the matching [FAO Crop Calendar entry](https://api-cropcalendar.apps.fao.org/). The counts above use the revised dates.
 
 ## Further reading
 

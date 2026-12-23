@@ -1,17 +1,18 @@
 ---
 slug: 'second-seasons-and-missing-harvest-dates'
 title: 'What a second planting season tells us about harvest'
-subtitle: 'How to preserve separate crop cycles when one operation has no recorded dates'
+subtitle: 'Two planting periods can lead to the same dates on a harvest calendar'
 description: 'Follow the second niger seed season in Ethiopia, two spinach harvests in Timor-Leste and a November boundary in Nepal without filling gaps in FAO records.'
 section: 'data'
 publicationType: 'ANALYSIS'
 status: 'PUBLISHED'
 datePublished: '2026-12-23'
+dateModified: '2026-12-23'
 publishedTimeUtc: '17:51:21'
 authors: ['agricultureid-data']
 tags: ['oilseeds', 'safflower', 'niger seed', 'turmeric', 'spinach']
 geographies: ['Ethiopia', 'Timor-Leste', 'Nepal']
-summary: 'Ethiopia’s moist zone has dates for two niger seed plantings and one harvest. A second planting can overlap safflower completely while the harvest comparison remains unresolved.'
+summary: 'In Ethiopia’s moist zone, both niger seed seasons share one harvest window. A comparison with safflower produces eight shared harvest dates for the first pair and none for the second.'
 keyPoints:
   [
     'The first Ethiopian oilseed pair shares eight harvest dates.',
@@ -40,6 +41,13 @@ sources:
     accessedAt: '2026-12-23'
     url: https://github.com/wwwpetrohryscom/agricultureid/blob/0ad5dbac1af2e8f9740fc5f6bd55dd7e2553b8b4/data/calendars/fao.ts
     supports: 'Planting and harvest records for ETH004, NPL001, NPL002, TLS006. The date counts and comparisons are AgricultureID calculations.'
+  - id: source-sessions
+    title: FAO Crop Calendar local seasons
+    organization: Food and Agriculture Organization of the United Nations
+    sourceType: INTERGOVERNMENTAL
+    accessedAt: '2026-12-23'
+    url: https://api-cropcalendar.apps.fao.org/
+    supports: Paired sowing and harvest dates for the same crop and zone, checked against the aggregate table.
 related:
   dataPages:
     [
@@ -56,7 +64,7 @@ related:
     ]
 ---
 
-A missing harvest date can look like a welcome break in a crowded field calendar. A blank cell on a farm planning sheet might even free up a crew. In the FAO record for niger seed in Ethiopia’s moist zone, there is no basis for that decision.
+Two planting windows and a single harvest period appear in the FAO activity table for niger seed in Ethiopia’s moist zone. A planner deciding when to book a crew needs to know which planting the harvest belongs to. The local season records point to both.
 
 ## Two oilseeds in one zone
 
@@ -67,9 +75,9 @@ The first season offers an unusually clear comparison. Both planting periods ope
 | Safflower, first   | March 6 to 30     | June 15 to July 30          |
 | Niger seed, first  | March 6 to 23     | July 23 to August 15        |
 | Safflower, second  | May 25 to July 30 | September 25 to November 22 |
-| Niger seed, second | June 5 to 23      | Unreported                  |
+| Niger seed, second | June 5 to 23      | July 23 to August 15        |
 
-The second niger seed planting shares all 19 dates with safflower. Copying the first season’s harvest into the blank would imply zero shared harvest dates with second-season safflower. Assigning the second safflower harvest to both would imply complete agreement. Both results would be inventions.
+The second niger seed planting shares all 19 dates with safflower. The harvests separate completely. By the time the second safflower harvest starts on September 25, the niger seed window has been closed for over a month. Counting each season’s dates independently would double the number of distinct niger seed harvest days.
 
 ## A real interval between two entries
 
@@ -83,13 +91,17 @@ In Timor-Leste’s South Coast Lowland, both Malabar spinach seasons have harves
 | Malabar spinach, first  | June 25 to July 25       |
 | Malabar spinach, second | August 25 to September 5 |
 
-That second spinach harvest has no dates in common with arrowroot. Here a zero follows from two complete windows, which is exactly what the Ethiopian comparison lacks.
+That second spinach harvest has no dates in common with arrowroot. As with the second Ethiopian oilseed pair, the zero follows from two complete harvest windows.
 
 ## A zone change in Nepal
 
 Turmeric in Nepal’s Terai closes on November 15, after sharing 15 dates with the local niger seed harvest. Hill turmeric opens that same day. Comparing the hill record with Terai niger seed increases the count to 31, but the result now describes two locations.
 
 The entries were updated in February 2021. Retaining crop, zone, season number and operation in every exported row lets a reader reproduce all three distinctions without treating a historical calendar as a forecast.
+
+## Calendar update
+
+On December 23, 2026, we checked the FAO activity export against the local season records. The second Ethiopian niger seed harvest dates previously left open in this article are now confirmed by the matching [FAO Crop Calendar entry](https://api-cropcalendar.apps.fao.org/). The counts above use the revised dates.
 
 ## Further reading
 

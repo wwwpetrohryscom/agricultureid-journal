@@ -7,6 +7,7 @@ section: 'data'
 publicationType: 'ANALYSIS'
 status: 'PUBLISHED'
 datePublished: '2026-12-23'
+dateModified: '2026-12-23'
 publishedTimeUtc: '18:27:55'
 authors: ['agricultureid-data']
 tags: ['pineapple', 'mandarin', 'olive', 'cashew', 'fruit supply']
@@ -52,6 +53,13 @@ sources:
     accessedAt: '2026-12-23'
     url: https://github.com/wwwpetrohryscom/agricultureid/blob/b614201dbd2e502348d426fecee11a546b38e1a3/data/calendars/fao.ts
     supports: 'Planting and harvest records for BGD001, CHL003, EGY001, ETH001, GNQ002, JOR002, JOR004, KEN024, LBR001, LBR003, PAK014, ZMB003, ZMB004. The date counts and comparisons are AgricultureID calculations.'
+  - id: source-sessions
+    title: FAO Crop Calendar local seasons
+    organization: Food and Agriculture Organization of the United Nations
+    sourceType: INTERGOVERNMENTAL
+    accessedAt: '2026-12-23'
+    url: https://api-cropcalendar.apps.fao.org/
+    supports: Paired sowing and harvest dates for the same crop and zone, checked against the aggregate table.
 related:
   dataPages:
     [
@@ -99,9 +107,13 @@ The selected Zambian cashew entry has no planting dates. This leaves planting ov
 
 In Bangladesh’s BGD001 zone, bitter gourd harvest occupies June 20 to August 20. The Pakistan PAK014 record contains all 62 of those dates without spanning an entire year. That finding places an upper and a lower bound on both origins, something the broad mandarin records cannot do.
 
-The Egyptian Delta’s second tomatillo harvest falls outside that bitter gourd window entirely. This is a true zero calculated from two dated intervals. The missing planting period in the same tomatillo row still prevents a planting comparison.
+The Egyptian Delta’s second tomatillo harvest runs from November 1 to February 28, entirely outside that bitter gourd window. The tomatillo planting period, January 20 to July 15, shares 29 dates with the Bangladesh planting. Even a month of simultaneous field preparation would tell a packhouse little about the timing of arrivals.
 
 For a supply decision, follow the regional records with dated deliveries, grades, rejection rates and transit times. The source rows here carry updates from 2020 through 2025. They are a starting point for those enquiries.
+
+## Calendar update
+
+On December 23, 2026, we checked the FAO activity export against the local season records. The second Egyptian tomatillo planting dates previously left open in this article are now confirmed by the matching [FAO Crop Calendar entry](https://api-cropcalendar.apps.fao.org/). The counts above use the revised dates.
 
 ## Further reading
 
