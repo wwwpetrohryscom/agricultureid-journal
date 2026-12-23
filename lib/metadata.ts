@@ -1,3 +1,4 @@
+import { socialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import { SITE, journalUrl } from './site';
 
@@ -28,6 +29,7 @@ export function buildMetadata({
   noindex?: boolean;
 }): Metadata {
   const url = journalUrl(path);
+  const image = socialImage(path ?? '', title);
   // The root layout declares `template: '%s · AgricultureID Journal'`, so a
   // page must return its BARE title and let the template add the suffix.
   // Building the full string here too produced "… · AgricultureID Journal ·
@@ -42,6 +44,7 @@ export function buildMetadata({
     description,
     alternates: { canonical: url },
     openGraph: {
+      images: [image],
       title: fullTitle,
       description,
       url,
@@ -51,7 +54,12 @@ export function buildMetadata({
       ...(publishedTime ? { publishedTime } : {}),
       ...(modifiedTime ? { modifiedTime } : {}),
     },
-    twitter: { card: 'summary_large_image', title: fullTitle, description },
+    twitter: {
+      images: [image],
+      card: 'summary_large_image',
+      title: fullTitle,
+      description,
+    },
     ...(noindex ? { robots: { index: false, follow: true } } : {}),
   };
 }

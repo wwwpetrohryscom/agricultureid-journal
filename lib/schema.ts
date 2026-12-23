@@ -1,3 +1,4 @@
+import { socialImage } from '@/lib/social-image';
 import type { Publication } from '@/types/publication';
 import { SCHEMA_TYPE } from '@/types/publication';
 import { AUTHOR_MAP } from './authors';
@@ -30,6 +31,7 @@ export function articleSchema(p: Publication) {
     '@context': 'https://schema.org',
     '@type': SCHEMA_TYPE[p.publicationType],
     headline: p.title,
+    image: socialImage(p.section + '/' + p.slug, p.seoTitle ?? p.title).url,
     ...(p.subtitle ? { alternativeHeadline: p.subtitle } : {}),
     description: p.description,
     datePublished: p.datePublished,

@@ -13,6 +13,94 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'corn-grain-iowa-illinois-indiana': {
+    path: '/compare/regions/corn-grain-iowa-illinois-indiana',
+    label: 'Corn grain yields in Iowa, Illinois and Indiana',
+  },
+  'soybeans-illinois-iowa-indiana': {
+    path: '/compare/regions/soybeans-illinois-iowa-indiana',
+    label: 'Soybean yields in Illinois, Iowa and Indiana',
+  },
+  'corn-silage-nebraska-minnesota-south-dakota': {
+    path: '/compare/regions/corn-silage-nebraska-minnesota-south-dakota',
+    label: 'Corn silage yields in Nebraska, Minnesota and South Dakota',
+  },
+  'winter-wheat-kansas-texas-nebraska': {
+    path: '/compare/regions/winter-wheat-kansas-texas-nebraska',
+    label: 'Winter wheat yields in Kansas, Texas and Nebraska',
+  },
+  'sorghum-kansas-texas-nebraska': {
+    path: '/compare/regions/sorghum-kansas-texas-nebraska',
+    label: 'Grain sorghum yields in Kansas, Texas and Nebraska',
+  },
+  'spring-wheat-dakotas-minnesota': {
+    path: '/compare/regions/spring-wheat-dakotas-minnesota',
+    label: 'Spring wheat yields in Minnesota and the Dakotas',
+  },
+  'barley-north-dakota-minnesota': {
+    path: '/compare/regions/barley-north-dakota-minnesota',
+    label: 'Barley yields in North Dakota and Minnesota',
+  },
+  'oats-iowa-minnesota-south-dakota': {
+    path: '/compare/regions/oats-iowa-minnesota-south-dakota',
+    label: 'Oat yields in Iowa, Minnesota and South Dakota',
+  },
+  'oil-sunflower-north-south-dakota': {
+    path: '/compare/regions/oil-sunflower-north-south-dakota',
+    label: 'Oil sunflower yields in the Dakotas',
+  },
+  'sugarbeets-minnesota-north-dakota-nebraska': {
+    path: '/compare/regions/sugarbeets-minnesota-north-dakota-nebraska',
+    label: 'Sugarbeet yields in Minnesota, North Dakota and Nebraska',
+  },
+  'peanuts-florida-texas': {
+    path: '/compare/regions/peanuts-florida-texas',
+    label: 'Peanut yields in Florida and Texas',
+  },
+  'upland-cotton-florida-texas-kansas': {
+    path: '/compare/regions/upland-cotton-florida-texas-kansas',
+    label: 'Upland cotton yields in Florida, Texas and Kansas',
+  },
+  'regional-iowa': {
+    path: '/countries/united-states/regions/iowa',
+    label: 'Iowa agriculture',
+  },
+  'regional-illinois': {
+    path: '/countries/united-states/regions/illinois',
+    label: 'Illinois agriculture',
+  },
+  'regional-indiana': {
+    path: '/countries/united-states/regions/indiana',
+    label: 'Indiana agriculture',
+  },
+  'regional-nebraska': {
+    path: '/countries/united-states/regions/nebraska',
+    label: 'Nebraska agriculture',
+  },
+  'regional-minnesota': {
+    path: '/countries/united-states/regions/minnesota',
+    label: 'Minnesota agriculture',
+  },
+  'regional-south-dakota': {
+    path: '/countries/united-states/regions/south-dakota',
+    label: 'South Dakota agriculture',
+  },
+  'regional-kansas': {
+    path: '/countries/united-states/regions/kansas',
+    label: 'Kansas agriculture',
+  },
+  'regional-texas': {
+    path: '/countries/united-states/regions/texas',
+    label: 'Texas agriculture',
+  },
+  'regional-north-dakota': {
+    path: '/countries/united-states/regions/north-dakota',
+    label: 'North Dakota agriculture',
+  },
+  'regional-florida': {
+    path: '/countries/united-states/regions/florida',
+    label: 'Florida agriculture',
+  },
   'australian-barley-yield-and-area': {
     path: '/compare/regions/australian-barley-yield-and-area',
     label: 'Barley in four Australian states',

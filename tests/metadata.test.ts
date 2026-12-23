@@ -72,3 +72,33 @@ describe('metadata — canonical URLs are always on the public host', () => {
     expect(m.robots).toEqual({ index: false, follow: true });
   });
 });
+
+describe('Journal social previews', () => {
+  it('generates stable public PNGs with separate identities for pages and revised titles', () => {
+    const preview = (title: string, path: string) =>
+      buildMetadata({ title, path, description: 'A test preview' });
+    const primary = preview('Year in review', 'data/harvest');
+    const images = primary.openGraph?.images;
+    expect(images).toEqual([
+      expect.objectContaining({
+        url: expect.stringMatching(
+          /^https:\/\/agricultureid\.com\/journal\/social\/[a-f0-9]{20}\.png$/,
+        ),
+        type: 'image/png',
+        alt: 'Year in review',
+        width: 1200,
+        height: 630,
+      }),
+    ]);
+    expect(primary.twitter?.images).toEqual(images);
+    expect(
+      preview('Year in review', '/data/harvest/').openGraph?.images,
+    ).toEqual(images);
+    expect(
+      preview('Updated harvest', 'data/harvest').openGraph?.images,
+    ).not.toEqual(images);
+    expect(
+      preview('Year in review', 'data/supply').openGraph?.images,
+    ).not.toEqual(images);
+  });
+});

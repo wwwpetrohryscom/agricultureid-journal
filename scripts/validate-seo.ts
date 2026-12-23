@@ -51,6 +51,7 @@ for (const f of files) {
     );
 }
 
+const cardPaths = new Set<string>();
 /* -- every page canonicalises to the public origin under /journal -------- */
 for (const f of html) {
   const rel = f.replace(process.cwd() + '/', '');
@@ -73,6 +74,39 @@ for (const f of html) {
       fail(`${rel}: canonical "${canonical}" has a trailing slash`);
   }
 
+  if (!f.endsWith('/404.html') && !f.endsWith('/404/index.html')) {
+    const og = body.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+    const twitter = body.match(
+      /<meta name="twitter:image" content="([^"]+)"/,
+    )?.[1];
+    const prefix = SITE.origin + SITE.basePath + '/social/';
+    if (
+      !og?.startsWith(prefix) ||
+      !/^([a-f0-9]{20})[.]png$/.test(og.slice(prefix.length)) ||
+      og !== twitter ||
+      cardPaths.has(og)
+    ) {
+      fail(rel + ' has an invalid or repeated social card');
+    } else {
+      cardPaths.add(og);
+      const file = join(OUT, og.slice(SITE.origin.length));
+      if (!existsSync(file)) fail(rel + ' is missing its social PNG');
+      else {
+        const png = readFileSync(file);
+        if (
+          png.length < 24 ||
+          png.readUInt32BE(0) !== 0x89504e47 ||
+          png.readUInt32BE(16) !== 1200 ||
+          png.readUInt32BE(20) !== 630
+        )
+          fail(rel + ' must have a 1200 by 630 PNG');
+      }
+    }
+    for (const tag of ['property="og:image:alt"', 'name="twitter:image:alt"']) {
+      if (!new RegExp('<meta ' + tag + ' content="[^"]+"').test(body))
+        fail(rel + ' is missing ' + tag);
+    }
+  }
   const title = body.match(/<title>([^<]*)<\/title>/i)?.[1];
   if (!title?.trim()) fail(`${rel}: no title`);
   // The title-suffix-applied-twice defect is NOT checked here. It cannot be

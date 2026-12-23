@@ -1,3 +1,4 @@
+import { socialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import '@/styles/globals.css';
 import { EcosystemBar } from '@/components/ecosystem/EcosystemBar';
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   alternates: { canonical: journalUrl() },
   openGraph: {
+    images: [socialImage('', SITE.name)],
     type: 'website',
     siteName: SITE.name,
     title: `${SITE.name} — ${SITE.tagline}`,
@@ -34,6 +36,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
   },
   twitter: {
+    images: [socialImage('', SITE.name)],
     card: 'summary_large_image',
     title: `${SITE.name} — ${SITE.tagline}`,
     description: SITE.description,
