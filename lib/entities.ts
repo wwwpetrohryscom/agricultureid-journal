@@ -13,6 +13,230 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'finger-and-foxtail-millet': {
+    path: '/compare/seasons/finger-and-foxtail-millet',
+    label: 'Finger and foxtail millet seasons in Africa and Asia',
+  },
+  'foxtail-millet-calendar': {
+    path: '/crop-calendars/foxtail-millet',
+    label: 'Foxtail millet calendar',
+  },
+  'finger-millet-calendar': {
+    path: '/crop-calendars/finger-millet',
+    label: 'Finger millet calendar',
+  },
+  'west-and-east-africa-fonio-teff': {
+    path: '/compare/seasons/west-and-east-africa-fonio-teff',
+    label: 'Fonio and teff harvests across four African countries',
+  },
+  'fonio-calendar': {
+    path: '/crop-calendars/fonio',
+    label: 'Fonio calendar',
+  },
+  'teff-calendar': {
+    path: '/crop-calendars/teff',
+    label: 'Teff calendar',
+  },
+  'andean-quinoa-nepal-buckwheat': {
+    path: '/compare/seasons/andean-quinoa-nepal-buckwheat',
+    label: 'Quinoa in Chile and Bolivia and buckwheat in Nepal',
+  },
+  'quinoa-calendar': {
+    path: '/crop-calendars/quinoa',
+    label: 'Quinoa calendar',
+  },
+  'buckwheat-calendar': {
+    path: '/crop-calendars/buckwheat',
+    label: 'Buckwheat calendar',
+  },
+  'triticale-clover-spring-harvests': {
+    path: '/compare/seasons/triticale-clover-spring-harvests',
+    label: 'Triticale in North Africa and clover in North Korea',
+  },
+  'triticale-calendar': {
+    path: '/crop-calendars/triticale',
+    label: 'Triticale calendar',
+  },
+  'red-clover-calendar': {
+    path: '/crop-calendars/red-clover',
+    label: 'Red clover calendar',
+  },
+  'white-clover-calendar': {
+    path: '/crop-calendars/white-clover',
+    label: 'White clover calendar',
+  },
+  'anise-caraway-egypt-bangladesh': {
+    path: '/compare/seasons/anise-caraway-egypt-bangladesh',
+    label: 'Anise and caraway in Egypt and Bangladesh',
+  },
+  'anise-calendar': {
+    path: '/crop-calendars/anise',
+    label: 'Anise calendar',
+  },
+  'caraway-calendar': {
+    path: '/crop-calendars/caraway',
+    label: 'Caraway calendar',
+  },
+  'egypt-nepal-cumin-coriander': {
+    path: '/compare/seasons/egypt-nepal-cumin-coriander',
+    label: 'Cumin and coriander in Egypt and Nepal',
+  },
+  'cumin-calendar': {
+    path: '/crop-calendars/cumin',
+    label: 'Cumin calendar',
+  },
+  'coriander-calendar': {
+    path: '/crop-calendars/coriander',
+    label: 'Coriander calendar',
+  },
+  'ginger-cardamom-nepal-cameroon-guinea': {
+    path: '/compare/seasons/ginger-cardamom-nepal-cameroon-guinea',
+    label: 'Ginger and cardamom in Nepal, Cameroon and Guinea',
+  },
+  'ginger-calendar': {
+    path: '/crop-calendars/ginger',
+    label: 'Ginger calendar',
+  },
+  'cardamom-calendar': {
+    path: '/crop-calendars/cardamom',
+    label: 'Cardamom calendar',
+  },
+  'leafy-crops-chard-celery-chives': {
+    path: '/compare/seasons/leafy-crops-chard-celery-chives',
+    label: 'Harvest timing for chard, celery, chives and rocket',
+  },
+  'swiss-chard-calendar': {
+    path: '/crop-calendars/swiss-chard',
+    label: 'Swiss chard calendar',
+  },
+  'celery-calendar': {
+    path: '/crop-calendars/celery',
+    label: 'Celery calendar',
+  },
+  'chives-calendar': {
+    path: '/crop-calendars/chives',
+    label: 'Chives calendar',
+  },
+  'rocket-calendar': {
+    path: '/crop-calendars/rocket',
+    label: 'Rocket calendar',
+  },
+  'pineapple-plantain-liberia-equatorial-guinea': {
+    path: '/compare/seasons/pineapple-plantain-liberia-equatorial-guinea',
+    label: 'Pineapple and plantain in Liberia and Equatorial Guinea',
+  },
+  'pineapple-calendar': {
+    path: '/crop-calendars/pineapple',
+    label: 'Pineapple calendar',
+  },
+  'plantain-calendar': {
+    path: '/crop-calendars/plantain',
+    label: 'Plantain calendar',
+  },
+  'mandarin-grapefruit-pear-harvests': {
+    path: '/compare/seasons/mandarin-grapefruit-pear-harvests',
+    label: 'Mandarin, grapefruit and pear calendars across three countries',
+  },
+  'mandarin-calendar': {
+    path: '/crop-calendars/mandarin',
+    label: 'Mandarin calendar',
+  },
+  'grapefruit-calendar': {
+    path: '/crop-calendars/grapefruit',
+    label: 'Grapefruit calendar',
+  },
+  'pear-calendar': {
+    path: '/crop-calendars/pear',
+    label: 'Pear calendar',
+  },
+  'olive-and-cashew-chile-jordan-kenya-zambia': {
+    path: '/compare/seasons/olive-and-cashew-chile-jordan-kenya-zambia',
+    label: 'Olive and cashew calendars in four countries',
+  },
+  'olive-calendar': {
+    path: '/crop-calendars/olive',
+    label: 'Olive calendar',
+  },
+  'cashew-calendar': {
+    path: '/crop-calendars/cashew',
+    label: 'Cashew calendar',
+  },
+  'bitter-gourd-eggplant-tomatillo': {
+    path: '/compare/seasons/bitter-gourd-eggplant-tomatillo',
+    label: 'Bitter gourd, scarlet eggplant and tomatillo seasons',
+  },
+  'bitter-gourd-calendar': {
+    path: '/crop-calendars/bitter-gourd',
+    label: 'Bitter gourd calendar',
+  },
+  'scarlet-eggplant-calendar': {
+    path: '/crop-calendars/scarlet-eggplant',
+    label: 'Scarlet eggplant calendar',
+  },
+  'tomatillo-calendar': {
+    path: '/crop-calendars/tomatillo',
+    label: 'Tomatillo calendar',
+  },
+  'sugarcane-bangladesh-pakistan-ethiopia': {
+    path: '/compare/seasons/sugarcane-bangladesh-pakistan-ethiopia',
+    label: 'Sugarcane calendars in Bangladesh, Pakistan and Ethiopia',
+  },
+  'sugarcane-calendar': {
+    path: '/crop-calendars/sugarcane',
+    label: 'Sugarcane calendar',
+  },
+  'cotton-jute-and-mallow': {
+    path: '/compare/seasons/cotton-jute-and-mallow',
+    label: 'Upland cotton, jute and jute mallow harvests',
+  },
+  'upland-cotton-calendar': {
+    path: '/crop-calendars/upland-cotton',
+    label: 'Upland cotton calendar',
+  },
+  'jute-calendar': {
+    path: '/crop-calendars/jute',
+    label: 'Jute calendar',
+  },
+  'jute-mallow-calendar': {
+    path: '/crop-calendars/jute-mallow',
+    label: 'Jute mallow calendar',
+  },
+  'bambara-black-gram-lupin': {
+    path: '/compare/seasons/bambara-black-gram-lupin',
+    label: 'Bambara groundnut, black gram and lupin seasons',
+  },
+  'bambara-groundnut-calendar': {
+    path: '/crop-calendars/bambara-groundnut',
+    label: 'Bambara groundnut calendar',
+  },
+  'lupin-calendar': {
+    path: '/crop-calendars/lupin',
+    label: 'Lupin calendar',
+  },
+  'black-gram-calendar': {
+    path: '/crop-calendars/black-gram',
+    label: 'Black gram calendar',
+  },
+  'artichokes-and-yams': {
+    path: '/compare/seasons/artichokes-and-yams',
+    label: 'Artichoke and yam harvests across two continents',
+  },
+  'artichoke-calendar': {
+    path: '/crop-calendars/artichoke',
+    label: 'Artichoke calendar',
+  },
+  'jerusalem-artichoke-calendar': {
+    path: '/crop-calendars/jerusalem-artichoke',
+    label: 'Jerusalem artichoke calendar',
+  },
+  'yam-calendar': {
+    path: '/crop-calendars/yam',
+    label: 'Yam calendar',
+  },
+  'harvest-calendar-explorer': {
+    path: '/harvest-calendar-explorer',
+    label: 'Harvest Calendar Explorer',
+  },
   'egypt-delta-herbs': {
     path: '/compare/seasons/egypt-delta-herbs',
     label: 'Dill, black cumin, parsley and purslane in Egypt',
