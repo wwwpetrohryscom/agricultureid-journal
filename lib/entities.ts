@@ -13,6 +13,98 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'argentina-agricultura': {
+    path: '/agricultural-authorities/argentina-agricultura',
+    label: 'Argentina agricultural authority',
+  },
+  'brazil-mapa': {
+    path: '/agricultural-authorities/brazil-mapa',
+    label: 'Brazil agricultural authority',
+  },
+  'germany-bmleh': {
+    path: '/agricultural-authorities/germany-bmleh',
+    label: 'Germany agricultural authority',
+  },
+  'czechia-mze': {
+    path: '/agricultural-authorities/czechia-mze',
+    label: 'Czechia agricultural authority',
+  },
+  'new-zealand-mpi': {
+    path: '/agricultural-authorities/new-zealand-mpi',
+    label: 'New Zealand agricultural authority',
+  },
+  'japan-maff': {
+    path: '/agricultural-authorities/japan-maff',
+    label: 'Japan agricultural authority',
+  },
+  'colombia-minagricultura': {
+    path: '/agricultural-authorities/colombia-minagricultura',
+    label: 'Colombia agricultural authority',
+  },
+  'peru-midagri': {
+    path: '/agricultural-authorities/peru-midagri',
+    label: 'Peru agricultural authority',
+  },
+  'italy-masaf': {
+    path: '/agricultural-authorities/italy-masaf',
+    label: 'Italy agricultural authority',
+  },
+  'turkiye-tarim-orman': {
+    path: '/agricultural-authorities/turkiye-tarim-orman',
+    label: 'Türkiye agricultural authority',
+  },
+  'china-moa': {
+    path: '/agricultural-authorities/china-moa',
+    label: 'China agricultural authority',
+  },
+  'nigeria-fmafs': {
+    path: '/agricultural-authorities/nigeria-fmafs',
+    label: 'Nigeria agricultural authority',
+  },
+  'pakistan-mnfsr': {
+    path: '/agricultural-authorities/pakistan-mnfsr',
+    label: 'Pakistan agricultural authority',
+  },
+  'ukraine-minagro': {
+    path: '/agricultural-authorities/ukraine-minagro',
+    label: 'Ukraine agricultural authority',
+  },
+  'saudi-arabia-mewa': {
+    path: '/agricultural-authorities/saudi-arabia-mewa',
+    label: 'Saudi Arabia agricultural authority',
+  },
+  'variety-registers-argentina-brazil': {
+    path: '/compare/authorities/variety-registers-argentina-brazil',
+    label: 'Variety registration in Argentina and Brazil',
+  },
+  'national-listing-germany-czechia': {
+    path: '/compare/authorities/national-listing-germany-czechia',
+    label: 'Variety testing in Germany and Czechia',
+  },
+  'plant-imports-new-zealand-japan': {
+    path: '/compare/authorities/plant-imports-new-zealand-japan',
+    label: 'Plant import checks in New Zealand and Japan',
+  },
+  'phytosanitary-documents-colombia-peru': {
+    path: '/compare/authorities/phytosanitary-documents-colombia-peru',
+    label: 'Plant import documents in Colombia and Peru',
+  },
+  'geographical-indications-italy-turkiye': {
+    path: '/compare/authorities/geographical-indications-italy-turkiye',
+    label: 'Geographical indications in Italy and Türkiye',
+  },
+  'pesticide-registration-china-japan': {
+    path: '/compare/authorities/pesticide-registration-china-japan',
+    label: 'Pesticide registration records in China and Japan',
+  },
+  'plant-variety-protection-nigeria-pakistan': {
+    path: '/compare/authorities/plant-variety-protection-nigeria-pakistan',
+    label: 'Plant variety protection in Nigeria and Pakistan',
+  },
+  'farm-support-ukraine-saudi-arabia': {
+    path: '/compare/authorities/farm-support-ukraine-saudi-arabia',
+    label: 'Farm support applications in Ukraine and Saudi Arabia',
+  },
   'agricultural-land-brazil-india-canada': {
     path: '/compare/countries/agricultural-land-brazil-india-canada',
     label: 'Agricultural land in Brazil, India and Canada',
