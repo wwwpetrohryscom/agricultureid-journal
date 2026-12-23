@@ -13,6 +13,178 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'bread-wheat-july-ethiopia-ecuador-burundi': {
+    path: '/compare/seasons/bread-wheat-july-ethiopia-ecuador-burundi',
+    label: 'July bread wheat in Ethiopia, Ecuador and Burundi',
+  },
+  'wheat-calendar': {
+    path: '/crop-calendars/wheat',
+    label: 'Wheat calendar',
+  },
+  'barley-bolivia-chile-colombia-bangladesh': {
+    path: '/compare/seasons/barley-bolivia-chile-colombia-bangladesh',
+    label: 'Barley across Bolivia, Chile, Colombia and Bangladesh',
+  },
+  'barley-calendar': {
+    path: '/crop-calendars/barley',
+    label: 'Barley calendar',
+  },
+  'oats-bolivia-chile-colombia-azerbaijan': {
+    path: '/compare/seasons/oats-bolivia-chile-colombia-azerbaijan',
+    label: 'Oat harvests from the Andes to Azerbaijan',
+  },
+  'oats-calendar': {
+    path: '/crop-calendars/oats',
+    label: 'Oats calendar',
+  },
+  'millet-ghana-guinea-cameroon-cote-divoire': {
+    path: '/compare/seasons/millet-ghana-guinea-cameroon-cote-divoire',
+    label: 'Millet in Ghana, Guinea, Cameroon and Côte d’Ivoire',
+  },
+  'millet-calendar': {
+    path: '/crop-calendars/millet',
+    label: 'Millet calendar',
+  },
+  'chickpea-lentil-algeria-bangladesh-azerbaijan': {
+    path: '/compare/seasons/chickpea-lentil-algeria-bangladesh-azerbaijan',
+    label: 'Chickpea and lentil in Algeria, Bangladesh and Azerbaijan',
+  },
+  'chickpea-calendar': {
+    path: '/crop-calendars/chickpea',
+    label: 'Chickpea calendar',
+  },
+  'lentil-calendar': {
+    path: '/crop-calendars/lentil',
+    label: 'Lentil calendar',
+  },
+  'dry-pea-groundnut-bangladesh-bolivia-burundi': {
+    path: '/compare/seasons/dry-pea-groundnut-bangladesh-bolivia-burundi',
+    label: 'Dry pea and groundnut around the end of April',
+  },
+  'pea-calendar': {
+    path: '/crop-calendars/pea',
+    label: 'Pea calendar',
+  },
+  'groundnut-calendar': {
+    path: '/crop-calendars/groundnut',
+    label: 'Groundnut calendar',
+  },
+  'lima-common-bean-kyrgyzstan-nepal-cabo-verde': {
+    path: '/compare/seasons/lima-common-bean-kyrgyzstan-nepal-cabo-verde',
+    label: 'Lima beans and dry common beans across five zones',
+  },
+  'lima-bean-calendar': {
+    path: '/crop-calendars/lima-bean',
+    label: 'Lima bean calendar',
+  },
+  'common-bean-calendar': {
+    path: '/crop-calendars/common-bean',
+    label: 'Common bean calendar',
+  },
+  'cassava-cameroon-bolivia-cote-divoire': {
+    path: '/compare/seasons/cassava-cameroon-bolivia-cote-divoire',
+    label: 'Cassava harvest coverage in Cameroon, Bolivia and Côte d’Ivoire',
+  },
+  'cassava-calendar': {
+    path: '/crop-calendars/cassava',
+    label: 'Cassava calendar',
+  },
+  'cabbage-brussels-sprouts-chile-cameroon-nepal': {
+    path: '/compare/seasons/cabbage-brussels-sprouts-chile-cameroon-nepal',
+    label: 'Cabbage and Brussels sprouts across four countries',
+  },
+  'cabbage-calendar': {
+    path: '/crop-calendars/cabbage',
+    label: 'Cabbage calendar',
+  },
+  'brussels-sprouts-calendar': {
+    path: '/crop-calendars/brussels-sprouts',
+    label: 'Brussels sprouts calendar',
+  },
+  'broccoli-cauliflower-cabo-verde-bangladesh-colombia': {
+    path: '/compare/seasons/broccoli-cauliflower-cabo-verde-bangladesh-colombia',
+    label: 'Broccoli and cauliflower in Cabo Verde, Bangladesh and Colombia',
+  },
+  'broccoli-calendar': {
+    path: '/crop-calendars/broccoli',
+    label: 'Broccoli calendar',
+  },
+  'cauliflower-calendar': {
+    path: '/crop-calendars/cauliflower',
+    label: 'Cauliflower calendar',
+  },
+  'kale-pak-choi-liberia-kenya-uganda': {
+    path: '/compare/seasons/kale-pak-choi-liberia-kenya-uganda',
+    label: 'Kale and pak choi across Liberia, Kenya and Uganda',
+  },
+  'kale-calendar': {
+    path: '/crop-calendars/kale',
+    label: 'Kale calendar',
+  },
+  'pak-choi-calendar': {
+    path: '/crop-calendars/pak-choi',
+    label: 'Pak choi calendar',
+  },
+  'turnip-cabo-verde-cameroon-azerbaijan': {
+    path: '/compare/seasons/turnip-cabo-verde-cameroon-azerbaijan',
+    label: 'Turnip harvests in Cabo Verde, Cameroon and Azerbaijan',
+  },
+  'turnip-calendar': {
+    path: '/crop-calendars/turnip',
+    label: 'Turnip calendar',
+  },
+  'tomato-chilli-eggplant-azerbaijan-colombia-chile': {
+    path: '/compare/seasons/tomato-chilli-eggplant-azerbaijan-colombia-chile',
+    label: 'Tomato, dry chilli and eggplant across three growing regions',
+  },
+  'tomato-calendar': {
+    path: '/crop-calendars/tomato',
+    label: 'Tomato calendar',
+  },
+  'chili-pepper-calendar': {
+    path: '/crop-calendars/chili-pepper',
+    label: 'Chili pepper calendar',
+  },
+  'eggplant-calendar': {
+    path: '/crop-calendars/eggplant',
+    label: 'Eggplant calendar',
+  },
+  'sweetcorn-burundi-cameroon-azerbaijan': {
+    path: '/compare/seasons/sweetcorn-burundi-cameroon-azerbaijan',
+    label: 'Sweetcorn in Burundi, Cameroon, Azerbaijan and Côte d’Ivoire',
+  },
+  'sweetcorn-calendar': {
+    path: '/crop-calendars/sweetcorn',
+    label: 'Sweetcorn calendar',
+  },
+  'watermelon-melon-cameroon-chile-azerbaijan': {
+    path: '/compare/seasons/watermelon-melon-cameroon-chile-azerbaijan',
+    label: 'Watermelon and melon in Cameroon, Chile and Azerbaijan',
+  },
+  'watermelon-calendar': {
+    path: '/crop-calendars/watermelon',
+    label: 'Watermelon calendar',
+  },
+  'melon-calendar': {
+    path: '/crop-calendars/melon',
+    label: 'Melon calendar',
+  },
+  'grapes-apples-jordan-chile-bolivia': {
+    path: '/compare/seasons/grapes-apples-jordan-chile-bolivia',
+    label: 'Grapes and apples in Jordan, Chile and Bolivia',
+  },
+  'grape-calendar': {
+    path: '/crop-calendars/grape',
+    label: 'Grape calendar',
+  },
+  'apple-calendar': {
+    path: '/crop-calendars/apple',
+    label: 'Apple calendar',
+  },
+  'global-harvest-availability-explorer': {
+    path: '/global-harvest-availability-explorer',
+    label: 'Global Harvest Availability Explorer',
+  },
   'carrot-beetroot-azerbaijan-bangladesh-bolivia': {
     path: '/compare/seasons/carrot-beetroot-azerbaijan-bangladesh-bolivia',
     label: 'Carrot and beetroot in Azerbaijan, Algeria, Bangladesh and Bolivia',
