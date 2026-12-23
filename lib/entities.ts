@@ -13,6 +13,95 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'agricultural-land-brazil-india-canada': {
+    path: '/compare/countries/agricultural-land-brazil-india-canada',
+    label: 'Agricultural land in Brazil, India and Canada',
+  },
+  'arable-land-ukraine-poland-romania': {
+    path: '/compare/countries/arable-land-ukraine-poland-romania',
+    label: 'Arable land in Ukraine, Poland and Romania',
+  },
+  'irrigation-spain-greece-turkiye': {
+    path: '/compare/countries/irrigation-spain-greece-turkiye',
+    label: 'Irrigation in Spain, Greece and Türkiye',
+  },
+  'fertilizer-new-zealand-netherlands-australia': {
+    path: '/compare/countries/fertilizer-new-zealand-netherlands-australia',
+    label: 'Fertilizer use in New Zealand, the Netherlands and Australia',
+  },
+  'crop-food-indices-brazil-india-thailand': {
+    path: '/compare/countries/crop-food-indices-brazil-india-thailand',
+    label: 'Crop and food indices in Brazil, India and Thailand',
+  },
+  'livestock-crops-australia-spain-argentina': {
+    path: '/compare/countries/livestock-crops-australia-spain-argentina',
+    label: 'Livestock and crop indices in Australia, Spain and Argentina',
+  },
+  'rural-employment-india-vietnam-thailand': {
+    path: '/compare/countries/rural-employment-india-vietnam-thailand',
+    label:
+      'Rural population and farm employment in India, Vietnam and Thailand',
+  },
+  'agriculture-gdp-jobs-ethiopia-kenya-nigeria': {
+    path: '/compare/countries/agriculture-gdp-jobs-ethiopia-kenya-nigeria',
+    label: 'Agriculture in GDP and jobs in Ethiopia, Kenya and Nigeria',
+  },
+  'worldbank-ag-con-fert-zs': {
+    path: '/datasets/worldbank-ag-con-fert-zs',
+    label: 'Fertilizer consumption dataset',
+  },
+  'worldbank-ag-lnd-agri-k2': {
+    path: '/datasets/worldbank-ag-lnd-agri-k2',
+    label: 'Agricultural area dataset',
+  },
+  'worldbank-ag-lnd-agri-zs': {
+    path: '/datasets/worldbank-ag-lnd-agri-zs',
+    label: 'Agricultural land share dataset',
+  },
+  'worldbank-ag-lnd-arbl-ha-pc': {
+    path: '/datasets/worldbank-ag-lnd-arbl-ha-pc',
+    label: 'Arable hectares per person dataset',
+  },
+  'worldbank-ag-lnd-arbl-zs': {
+    path: '/datasets/worldbank-ag-lnd-arbl-zs',
+    label: 'Arable land share dataset',
+  },
+  'worldbank-ag-lnd-frst-zs': {
+    path: '/datasets/worldbank-ag-lnd-frst-zs',
+    label: 'Forest area share dataset',
+  },
+  'worldbank-ag-lnd-irig-ag-zs': {
+    path: '/datasets/worldbank-ag-lnd-irig-ag-zs',
+    label: 'Irrigated agricultural land dataset',
+  },
+  'worldbank-ag-lnd-prcp-mm': {
+    path: '/datasets/worldbank-ag-lnd-prcp-mm',
+    label: 'Average precipitation dataset',
+  },
+  'worldbank-ag-prd-crop-xd': {
+    path: '/datasets/worldbank-ag-prd-crop-xd',
+    label: 'Crop production index dataset',
+  },
+  'worldbank-ag-prd-food-xd': {
+    path: '/datasets/worldbank-ag-prd-food-xd',
+    label: 'Food production index dataset',
+  },
+  'worldbank-ag-prd-lvsk-xd': {
+    path: '/datasets/worldbank-ag-prd-lvsk-xd',
+    label: 'Livestock production index dataset',
+  },
+  'worldbank-nv-agr-totl-zs': {
+    path: '/datasets/worldbank-nv-agr-totl-zs',
+    label: 'Agriculture in GDP dataset',
+  },
+  'worldbank-sl-agr-empl-zs': {
+    path: '/datasets/worldbank-sl-agr-empl-zs',
+    label: 'Agricultural employment dataset',
+  },
+  'worldbank-sp-rur-totl-zs': {
+    path: '/datasets/worldbank-sp-rur-totl-zs',
+    label: 'Rural population dataset',
+  },
   'maris-huntsman-cadenza': {
     path: '/compare/cultivars/maris-huntsman-cadenza',
     label: 'Maris Huntsman vs Cadenza wheat yields',
