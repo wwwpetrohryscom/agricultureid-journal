@@ -24,6 +24,23 @@ export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 let CACHE: Publication[] | null = null;
 
+type PublicationOrder = Pick<
+  Publication,
+  'slug' | 'datePublished' | 'publishedTimeUtc'
+>;
+
+// Scheduled publication remains date-based. Use a known release time to order
+// batches on busy days. Undated times retain the archive's alphabetical order.
+export function newestFirst(a: PublicationOrder, b: PublicationOrder) {
+  return (
+    b.datePublished.localeCompare(a.datePublished) ||
+    String(b.publishedTimeUtc ?? '').localeCompare(
+      String(a.publishedTimeUtc ?? ''),
+    ) ||
+    a.slug.localeCompare(b.slug)
+  );
+}
+
 function readOne(
   section: Section,
   file: string,
@@ -71,11 +88,7 @@ export async function allPublications(): Promise<Publication[]> {
     }
   }
 
-  out.sort((a, b) =>
-    a.datePublished === b.datePublished
-      ? a.slug.localeCompare(b.slug)
-      : b.datePublished.localeCompare(a.datePublished),
-  );
+  out.sort(newestFirst);
   CACHE = out;
   return out;
 }

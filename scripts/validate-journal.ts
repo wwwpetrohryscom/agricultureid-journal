@@ -129,6 +129,15 @@ async function main() {
     /* -- dates -------------------------------------------------------------- */
     if (!ISO.test(p.datePublished ?? ''))
       fail(`${at}: datePublished must be an ISO date`);
+    if (
+      p.publishedTimeUtc !== undefined &&
+      (typeof p.publishedTimeUtc !== 'string' ||
+        !/^(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d$/.test(p.publishedTimeUtc))
+    ) {
+      fail(
+        `${at}: publishedTimeUtc must be a quoted UTC time in HH:mm:ss format`,
+      );
+    }
     if (p.dateModified) {
       if (!ISO.test(p.dateModified))
         fail(`${at}: dateModified must be an ISO date`);

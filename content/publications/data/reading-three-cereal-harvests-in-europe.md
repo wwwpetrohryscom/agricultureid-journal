@@ -7,6 +7,7 @@ section: 'data'
 publicationType: 'ANALYSIS'
 status: 'PUBLISHED'
 datePublished: '2026-12-23'
+publishedTimeUtc: '14:34:10'
 authors: ['agricultureid-data']
 tags: ['grain supply', 'crop area', 'regional boundaries']
 geographies: ['Poland', 'Italy', 'Spain']

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
   allPublications,
+  newestFirst,
   isPromoted,
   isPublic,
   activeSections,
@@ -24,6 +25,27 @@ import { CONSENT_STORAGE_KEY } from '@/lib/consent/config';
 import { SITE } from '@/lib/site';
 
 const pubs = await allPublications();
+it('orders release batches by day and known UTC time and keeps slug ties stable', () => {
+  const day = '2026-12-23';
+  const items = [
+    { slug: 'a', datePublished: day },
+    { slug: 'b', datePublished: day, publishedTimeUtc: '02:10:30' },
+    { slug: 'z', datePublished: day, publishedTimeUtc: '14:34:10' },
+    { slug: 'y', datePublished: day, publishedTimeUtc: '14:34:10' },
+    { slug: 'd', datePublished: '2026-12-22', publishedTimeUtc: '23:55:30' },
+    { slug: 'c', datePublished: day },
+    { slug: 'e', datePublished: '2026-12-24' },
+  ];
+  expect(items.sort(newestFirst).map((p) => p.slug)).toEqual([
+    'e',
+    'y',
+    'z',
+    'b',
+    'a',
+    'c',
+    'd',
+  ]);
+});
 
 describe('journal — the format is a claim the model enforces', () => {
   it('maps only time-sensitive formats to NewsArticle', () => {

@@ -14,6 +14,10 @@ publication or a correction over here.
 2. Write the frontmatter. The required fields are `slug`, `title`,
    `description`, `section`, `publicationType`, `status`, `authors`,
    `datePublished` and `summary`; the format decides what else is required.
+   For multiple releases on one day, record the known UTC release time as
+   `publishedTimeUtc: '14:34:10'` in the frontmatter. On the same date, timed
+   releases appear first in descending order. Entries with the same time or
+   no time sort by slug. Scheduling still uses the calendar date.
 3. Write the body in Markdown.
 4. `npm run validate:journal` — fast, offline, no build needed.
 5. Commit and open a pull request. CI runs the editorial, SEO and routing

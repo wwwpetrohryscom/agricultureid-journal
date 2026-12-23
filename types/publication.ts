@@ -391,6 +391,8 @@ export interface Publication {
   tags: readonly string[];
   authors: readonly string[];
   datePublished: string;
+  /** UTC release time (HH:mm:ss) for ordering issues published on the same day. */
+  publishedTimeUtc?: string;
   dateModified?: string;
   featured?: boolean;
   /** Lead item on the front page. At most one across the whole publication. */
