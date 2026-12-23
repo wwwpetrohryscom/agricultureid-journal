@@ -210,3 +210,30 @@ it('includes late corrections in feed and section dates without reordering artic
   expect(pages[0]?.datePublished).toBe('2026-09-10');
   expect(latestChange([])).toBeUndefined();
 });
+
+describe('Crop and country analyses', () => {
+  it('preserves the harvested-area denominator and exact source vintages', () => {
+    const ua = pubs.find((p) => p.slug === 'ukraine-cereal-yield-and-harvest')!;
+    const soy = pubs.find(
+      (p) => p.slug === 'brazil-us-soybean-production-and-yield',
+    )!;
+    for (const p of [ua, soy]) {
+      expect(isPublic(p)).toBe(true);
+      expect(articleSchema(p)['@type']).toBe('Article');
+      expect(p.sources?.some((s) => s.sourceType === 'INTERGOVERNMENTAL')).toBe(
+        true,
+      );
+      expect(p.bodyHtml).toContain('<table>');
+      expect(p.related?.tools).toContain('production-area-yield-calculator');
+    }
+    expect(ua.bodyHtml).toContain(
+      Math.round((59318005.32 * 1000) / 5578.1).toLocaleString('en'),
+    );
+    expect(soy.bodyHtml).toContain(
+      (144473768 - 118836440).toLocaleString('en'),
+    );
+    expect(soy.bodyHtml).toContain(
+      (152144238 - 113272630 - (144473768 - 118836440)).toLocaleString('en'),
+    );
+  });
+});

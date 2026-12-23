@@ -13,6 +13,27 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'eastern-europe-producers': {
+    path: '/compare/countries/eastern-europe-producers',
+    label: 'Cereal production and yield in Eastern Europe',
+  },
+  'major-oilseeds': {
+    path: '/compare/crops/major-oilseeds',
+    label: 'Soybeans and other oilseed crops',
+  },
+  'cereal-yield': {
+    path: '/agricultural-data/cereal-yield',
+    label: 'Cereal yield by country',
+  },
+  'cereal-production': {
+    path: '/agricultural-data/cereal-production',
+    label: 'Cereal production by country',
+  },
+  soybeans: {
+    path: '/agricultural-markets/soybeans',
+    label: 'Soybean market data',
+  },
+
   'climate-and-water': {
     path: '/climate-and-water#irrigation-flags',
     label: 'FAOSTAT irrigation records and flags',
