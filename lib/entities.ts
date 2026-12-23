@@ -13,6 +13,186 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'carrot-beetroot-azerbaijan-bangladesh-bolivia': {
+    path: '/compare/seasons/carrot-beetroot-azerbaijan-bangladesh-bolivia',
+    label: 'Carrot and beetroot in Azerbaijan, Algeria, Bangladesh and Bolivia',
+  },
+  'carrot-calendar': {
+    path: '/crop-calendars/carrot',
+    label: 'Carrot calendar',
+  },
+  'beetroot-calendar': {
+    path: '/crop-calendars/beetroot',
+    label: 'Beetroot calendar',
+  },
+  'onion-garlic-bolivia-chile-colombia-algeria': {
+    path: '/compare/seasons/onion-garlic-bolivia-chile-colombia-algeria',
+    label: 'Onion and garlic harvests in the Andes and North Africa',
+  },
+  'onion-calendar': {
+    path: '/crop-calendars/onion',
+    label: 'Onion calendar',
+  },
+  'garlic-calendar': {
+    path: '/crop-calendars/garlic',
+    label: 'Garlic calendar',
+  },
+  'pumpkin-cucumber-chile-azerbaijan-cameroon': {
+    path: '/compare/seasons/pumpkin-cucumber-chile-azerbaijan-cameroon',
+    label: 'Pumpkin and cucumber in Chile, Azerbaijan and Cameroon',
+  },
+  'pumpkin-calendar': {
+    path: '/crop-calendars/pumpkin',
+    label: 'Pumpkin calendar',
+  },
+  'cucumber-calendar': {
+    path: '/crop-calendars/cucumber',
+    label: 'Cucumber calendar',
+  },
+  'lettuce-radish-leek-may-harvest': {
+    path: '/compare/seasons/lettuce-radish-leek-may-harvest',
+    label: 'Lettuce, radish and leek across three continents',
+  },
+  'lettuce-calendar': {
+    path: '/crop-calendars/lettuce',
+    label: 'Lettuce calendar',
+  },
+  'radish-calendar': {
+    path: '/crop-calendars/radish',
+    label: 'Radish calendar',
+  },
+  'leek-calendar': {
+    path: '/crop-calendars/leek',
+    label: 'Leek calendar',
+  },
+  'faba-bean-bangladesh-colombia-chile-algeria': {
+    path: '/compare/seasons/faba-bean-bangladesh-colombia-chile-algeria',
+    label: 'Four faba bean calendars from Bangladesh to Chile',
+  },
+  'faba-bean-calendar': {
+    path: '/crop-calendars/faba-bean',
+    label: 'Faba bean calendar',
+  },
+  'cowpea-mung-bean-october-january': {
+    path: '/compare/seasons/cowpea-mung-bean-october-january',
+    label: 'Cowpea and mung bean across October and January',
+  },
+  'cowpea-calendar': {
+    path: '/crop-calendars/cowpea',
+    label: 'Cowpea calendar',
+  },
+  'mung-bean-calendar': {
+    path: '/crop-calendars/mung-bean',
+    label: 'Mung bean calendar',
+  },
+  'pigeon-pea-clover-winter-overlap': {
+    path: '/compare/seasons/pigeon-pea-clover-winter-overlap',
+    label: 'Pigeon pea, berseem clover and alfalfa at the year boundary',
+  },
+  'pigeon-pea-calendar': {
+    path: '/crop-calendars/pigeon-pea',
+    label: 'Pigeon pea calendar',
+  },
+  'berseem-clover-calendar': {
+    path: '/crop-calendars/berseem-clover',
+    label: 'Berseem clover calendar',
+  },
+  'alfalfa-calendar': {
+    path: '/crop-calendars/alfalfa',
+    label: 'Alfalfa calendar',
+  },
+  'sweet-potato-bangladesh-djibouti-cameroon': {
+    path: '/compare/seasons/sweet-potato-bangladesh-djibouti-cameroon',
+    label: 'Sweet potato harvests in Bangladesh, Djibouti and Cameroon',
+  },
+  'sweet-potato-calendar': {
+    path: '/crop-calendars/sweet-potato',
+    label: 'Sweet potato calendar',
+  },
+  'durum-emmer-ethiopia-algeria-azerbaijan': {
+    path: '/compare/seasons/durum-emmer-ethiopia-algeria-azerbaijan',
+    label: 'Durum wheat and emmer in Ethiopia, Algeria and Azerbaijan',
+  },
+  'durum-wheat-calendar': {
+    path: '/crop-calendars/durum-wheat',
+    label: 'Durum wheat calendar',
+  },
+  'emmer-calendar': {
+    path: '/crop-calendars/emmer',
+    label: 'Emmer calendar',
+  },
+  'flax-eritrea-ethiopia-nepal-azerbaijan': {
+    path: '/compare/seasons/flax-eritrea-ethiopia-nepal-azerbaijan',
+    label: 'Flax in Eritrea, Ethiopia, Nepal and Azerbaijan',
+  },
+  'flax-calendar': {
+    path: '/crop-calendars/flax',
+    label: 'Flax calendar',
+  },
+  'cotton-eritrea-senegal-nepal-pakistan': {
+    path: '/compare/seasons/cotton-eritrea-senegal-nepal-pakistan',
+    label: 'Cotton calendars in Eritrea, Senegal, Nepal and Pakistan',
+  },
+  'cotton-calendar': {
+    path: '/crop-calendars/cotton',
+    label: 'Cotton calendar',
+  },
+  'mustard-fenugreek-nepal-bangladesh-myanmar': {
+    path: '/compare/seasons/mustard-fenugreek-nepal-bangladesh-myanmar',
+    label: 'Mustard and fenugreek in Nepal, Bangladesh and Myanmar',
+  },
+  'mustard-calendar': {
+    path: '/crop-calendars/mustard',
+    label: 'Mustard calendar',
+  },
+  'fenugreek-calendar': {
+    path: '/crop-calendars/fenugreek',
+    label: 'Fenugreek calendar',
+  },
+  'orange-timor-leste-jordan-eritrea': {
+    path: '/compare/seasons/orange-timor-leste-jordan-eritrea',
+    label: 'Orange harvests in Timor-Leste, Jordan and Eritrea',
+  },
+  'orange-calendar': {
+    path: '/crop-calendars/orange',
+    label: 'Orange calendar',
+  },
+  'lemon-equatorial-guinea-chile-jordan': {
+    path: '/compare/seasons/lemon-equatorial-guinea-chile-jordan',
+    label: 'Lemon harvest coverage in Equatorial Guinea, Chile and Jordan',
+  },
+  'lemon-calendar': {
+    path: '/crop-calendars/lemon',
+    label: 'Lemon calendar',
+  },
+  'peach-cherry-jordan-chile': {
+    path: '/compare/seasons/peach-cherry-jordan-chile',
+    label: 'Peach and cherry harvest dates in Jordan and Chile',
+  },
+  'peach-calendar': {
+    path: '/crop-calendars/peach',
+    label: 'Peach calendar',
+  },
+  'cherry-calendar': {
+    path: '/crop-calendars/cherry',
+    label: 'Cherry calendar',
+  },
+  'almond-apricot-chile-jordan': {
+    path: '/compare/seasons/almond-apricot-chile-jordan',
+    label: 'Almond and apricot calendars in Chile and Jordan',
+  },
+  'almond-calendar': {
+    path: '/crop-calendars/almond',
+    label: 'Almond calendar',
+  },
+  'apricot-calendar': {
+    path: '/crop-calendars/apricot',
+    label: 'Apricot calendar',
+  },
+  'global-crop-seasonality-matrix': {
+    path: '/global-crop-seasonality-matrix',
+    label: 'Global Crop Seasonality Matrix',
+  },
   'okra-peppers-nepal-jordan-pakistan': {
     path: '/compare/seasons/okra-peppers-nepal-jordan-pakistan',
     label: 'Okra and sweet pepper in Nepal, Jordan and Pakistan',
