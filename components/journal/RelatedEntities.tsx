@@ -39,6 +39,7 @@ export function RelatedEntitiesPanel({ related }: { related?: Related }) {
   return (
     <section
       className="mt-12 rounded-lg border border-ink-200 bg-parchment-50 p-5"
+      id="related-records"
       aria-label="In the AgricultureID knowledge base"
     >
       <h2 className="font-serif text-lg text-forest-900">

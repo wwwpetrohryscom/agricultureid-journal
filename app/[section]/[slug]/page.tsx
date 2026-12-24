@@ -122,6 +122,20 @@ export default async function PublicationPage({ params }: Params) {
           <p className="mt-5 border-l-2 border-forest-600 pl-4 font-serif text-lg leading-relaxed text-ink-800">
             {p.summary}
           </p>
+          <nav
+            className="mt-5 flex flex-wrap gap-x-4 gap-y-3 text-sm font-medium text-forest-700 underline underline-offset-4"
+            aria-label="Article navigation"
+          >
+            <a href="#article-body">Read article</a>
+            {!!p.sources?.length && (
+              <a href="#sources">Sources ({p.sources.length})</a>
+            )}
+            {p.related &&
+              Object.values(p.related).some(
+                (v) => Array.isArray(v) && v.length > 0,
+              ) && <a href="#related-records">Related data</a>}
+            <Link href="/#archive">All articles</Link>
+          </nav>
         </header>
 
         {p.keyPoints && p.keyPoints.length > 0 && (
@@ -146,7 +160,8 @@ export default async function PublicationPage({ params }: Params) {
           renderer is configured so that it would still be safe if it were not.
         */}
         <div
-          className="journal-prose mt-8"
+          id="article-body"
+          className="journal-prose mt-8 scroll-mt-20"
           dangerouslySetInnerHTML={{ __html: p.bodyHtml }}
         />
 

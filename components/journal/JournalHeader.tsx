@@ -30,19 +30,38 @@ export function JournalHeader({ sections }: { sections: readonly Section[] }) {
               {SITE.tagline}
             </span>
           </Link>
-          <a
-            href={platformUrl()}
-            className="text-sm text-forest-700 hover:underline"
+          <nav
+            aria-label="AgricultureID resources"
+            className="flex flex-wrap gap-x-4 gap-y-2 text-sm font-medium text-forest-700"
           >
-            ← AgricultureID knowledge base
-          </a>
+            <a className="hover:underline" href={platformUrl('explore')}>
+              All topics
+            </a>
+            <a className="hover:underline" href={platformUrl('crop-calendars')}>
+              Calendars
+            </a>
+            <a className="hover:underline" href={platformUrl('compare')}>
+              Compare
+            </a>
+            <a className="hover:underline" href={platformUrl()}>
+              AgricultureID ↗
+            </a>
+          </nav>
         </div>
 
         <nav aria-label="Journal sections" className="mt-4">
-          <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
+          <ul className="flex flex-wrap gap-x-4 gap-y-3 text-sm">
             <li>
               <Link href="/" className="text-ink-700 hover:text-forest-700">
-                Latest
+                Journal home
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/#archive"
+                className="font-semibold text-forest-800 hover:underline"
+              >
+                All articles
               </Link>
             </li>
             {sections.map((s) => (

@@ -16,6 +16,7 @@ export function SourceList({
   return (
     <section
       className="mt-12 border-t border-ink-200 pt-6"
+      id="sources"
       aria-label="Sources"
     >
       <h2 className="font-serif text-xl text-forest-900">Sources</h2>

@@ -143,9 +143,16 @@ for (const f of html) {
   const urls = [...body.matchAll(/(?:href|src)="(\/[^"]*)"/g)].map(
     (m) => m[1]!,
   );
-  const escaped = urls.filter(
-    (u) => !u.startsWith(`${BASE}/`) && u !== BASE && u !== '/',
-  );
+  const escaped = urls.filter((u) => {
+    // Check the route independently of fragments such as /journal#archive.
+    const { pathname, origin } = new URL(u, SITE.origin);
+    return (
+      origin !== SITE.origin ||
+      (!pathname.startsWith(`${BASE}/`) &&
+        pathname !== BASE &&
+        pathname !== '/')
+    );
+  });
   if (escaped.length)
     fail(
       `${rel}: ${escaped.length} internal URL(s) outside ${BASE} — e.g. ${[...new Set(escaped)].slice(0, 3).join(', ')}`,

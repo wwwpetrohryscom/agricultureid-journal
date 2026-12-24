@@ -1,3 +1,4 @@
+import { BrowseList } from '@/components/journal/BrowseList';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Container } from '@/components/ui/Container';
@@ -7,6 +8,7 @@ import { buildMetadata } from '@/lib/metadata';
 import { breadcrumbSchema } from '@/lib/schema';
 import { activeSections, publicationsInSection } from '@/lib/publications';
 import {
+  PUBLICATION_TYPE_LABEL,
   SECTION_DESCRIPTION,
   SECTION_LABEL,
   SECTIONS,
@@ -66,11 +68,29 @@ export default async function SectionPage({ params }: Params) {
           {items.length} publication{items.length === 1 ? '' : 's'}
         </p>
       </header>
-      <div className="mt-2">
+      <BrowseList
+        label="Filter section articles"
+        placeholder="Find a topic, country or crop"
+        groupLabel="All formats"
+        layout="divide-y divide-ink-100"
+        pageSize={8}
+        entries={items.map((p) => ({
+          name: p.title,
+          group: PUBLICATION_TYPE_LABEL[p.publicationType],
+          keywords: [
+            p.subtitle,
+            p.description,
+            ...p.tags,
+            ...(p.geographies ?? []),
+          ].join(' '),
+        }))}
+      >
         {items.map((p) => (
-          <PublicationCard key={p.slug} p={p} />
+          <li key={p.slug}>
+            <PublicationCard p={p} />
+          </li>
         ))}
-      </div>
+      </BrowseList>
     </Container>
   );
 }

@@ -1,3 +1,4 @@
+import { BrowseList } from '@/components/journal/BrowseList';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Container } from '@/components/ui/Container';
@@ -49,28 +50,38 @@ export default async function JournalHome() {
         {SITE.name} — {SITE.tagline}
       </h1>
 
-      {lead && (
-        <section aria-label="Lead story">
-          <PublicationCard p={lead} variant="lead" />
-        </section>
-      )}
-
-      {featured.length > 0 && (
-        <section className="mt-8" aria-label="Featured">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-500">
-            Featured
-          </h2>
-          <div className="mt-2 grid gap-x-10 sm:grid-cols-2">
-            {featured.map((p) => (
-              <PublicationCard key={p.slug} p={p} />
-            ))}
-          </div>
-        </section>
-      )}
-
+      <nav
+        aria-label="Browse the Journal"
+        className="flex flex-wrap items-center gap-2 text-sm font-medium text-forest-800"
+      >
+        <a
+          href="#latest"
+          className="rounded-full bg-forest-800 px-4 py-2 text-white"
+        >
+          Latest
+        </a>
+        <a
+          href="#archive"
+          className="rounded-full border border-forest-200 px-4 py-2 hover:bg-forest-50"
+        >
+          Browse {all.length} articles ↓
+        </a>
+        <a
+          href="#harvest-series"
+          className="rounded-full border border-forest-200 px-4 py-2 hover:bg-forest-50"
+        >
+          Harvest series ↓
+        </a>
+        <Link
+          href="/search"
+          className="rounded-full border border-forest-200 px-4 py-2 hover:bg-forest-50"
+        >
+          Search Journal
+        </Link>
+      </nav>
       {latest.length > 0 && (
-        <section className="mt-10" aria-label="Latest">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-500">
+        <section id="latest" className="mt-8 scroll-mt-24" aria-label="Latest">
+          <h2 className="font-serif text-2xl font-bold text-forest-900">
             Latest
           </h2>
           <div className="mt-2 grid gap-x-10 sm:grid-cols-2">
@@ -81,7 +92,56 @@ export default async function JournalHome() {
         </section>
       )}
 
-      <section className="mt-12" aria-label="Harvest calendar series">
+      <section
+        id="archive"
+        className="mt-10 scroll-mt-24 rounded-xl bg-parchment-50 p-4 sm:p-6"
+      >
+        <h2 className="font-serif text-2xl font-bold text-forest-900">
+          All articles
+        </h2>
+        <p className="mt-1 text-sm text-ink-600">
+          Search by topic, crop or country, or choose a section.
+        </p>
+        <BrowseList
+          label="Find a Journal article"
+          placeholder="Try rice, Kenya or harvest"
+          groupLabel="All sections"
+          entries={all.map((p) => ({
+            name: p.title,
+            group: SECTION_LABEL[p.section],
+            keywords: [
+              p.subtitle,
+              p.description,
+              ...p.tags,
+              ...(p.geographies ?? []),
+            ].join(' '),
+          }))}
+          layout="grid gap-3 sm:grid-cols-2"
+          pageSize={8}
+        >
+          {all.map((p) => (
+            <li key={p.section + p.slug}>
+              <Link
+                prefetch={false}
+                href={'/' + p.section + '/' + p.slug}
+                className="block h-full rounded-lg border border-ink-100 bg-white p-4 hover:border-forest-400"
+              >
+                <span className="text-xs font-medium text-ink-600">
+                  {SECTION_LABEL[p.section]} · {p.datePublished}
+                </span>
+                <span className="mt-1 block font-serif text-lg leading-snug text-forest-900">
+                  {p.title}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </BrowseList>
+      </section>
+      <section
+        id="harvest-series"
+        className="mt-12 scroll-mt-24"
+        aria-label="Harvest calendar series"
+      >
         <h2 className="font-serif text-xl text-forest-900">
           Changing harvest origins
         </h2>
@@ -112,10 +172,30 @@ export default async function JournalHome() {
           ))}
         </div>
       </section>
+      <div className="mt-12">
+        {' '}
+        {lead && (
+          <section aria-label="Lead story">
+            <PublicationCard p={lead} variant="lead" />
+          </section>
+        )}
+        {featured.length > 0 && (
+          <section className="mt-8" aria-label="Featured">
+            <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-500">
+              Featured
+            </h2>
+            <div className="mt-2 grid gap-x-10 sm:grid-cols-2">
+              {featured.map((p) => (
+                <PublicationCard key={p.slug} p={p} />
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
       <section className="mt-12" aria-label="Sections">
         <h2 className="font-serif text-xl text-forest-900">Sections</h2>
         <p className="mt-1 text-sm text-ink-600">
-          Only sections that hold published work appear here.
+          Choose a section to see its articles and filter by topic.
         </p>
         <dl className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {sections.map((s) => {
