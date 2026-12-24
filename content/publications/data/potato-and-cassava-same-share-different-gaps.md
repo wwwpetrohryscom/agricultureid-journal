@@ -101,7 +101,7 @@ Those two breaks add to 183 days. Yet both leading countries receive the same sh
 | Onion   |           343 | Ethiopia        | 33.1% |                   102 | 2,722 |
 | Garlic  |           335 | Chad            | 36.3% |                    92 | 3,045 |
 
-Every covered date gets one unit. If three countries share a harvest day each receives one third. Sierra Leone has more opportunities than Eritrea to accumulate fractions. Its harvest overlaps Chad on both sides of July. It also overlaps Equatorial Guinea and Cabo Verde early in the year. Those fractions close the 31-day difference in exclusive coverage when the shares are rounded.
+Every covered date gets one unit. If three countries share a harvest day each receives one third. Sierra Leone has more opportunities than Eritrea to accumulate fractions. Its harvest overlaps Chad on both sides of July. It also overlaps Equatorial Guinea and Cabo Verde early in the year. Those fractions close the entire 31-day difference in exclusive coverage. Each leading country receives exactly 255⅔ days out of 365 before rounding.
 
 ## A half-day difference in garlic
 

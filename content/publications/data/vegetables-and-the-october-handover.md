@@ -30,7 +30,7 @@ keyPoints:
   [
     'Morocco shares October 31 with Cabo Verde in watermelon.',
     'All four turnip countries have harvests on November 1.',
-    'The cabbage harvest in Ghana starts nine days after Myanmar closes.',
+    'Nine open dates separate the cabbage harvests in Myanmar and Ghana.',
   ]
 sources:
   - id: source-fao

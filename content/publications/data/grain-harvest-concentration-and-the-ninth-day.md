@@ -100,7 +100,7 @@ Egypt has a 61-day harvest from August 1 to September 30. For the first 15 days 
 | Rice        |          307 | Ecuador 52.9%    |                          139 | 3,693 |
 | Sorghum     |          346 | Madagascar 39.3% |                          136 | 2,848 |
 
-Uganda leads two groups. In barley it overlaps Ecuador for 32 days and Chile for 46. In wheat it shares just 17 dates with Burundi. A second wheat season in Mali gives the group much of its early coverage. Remove Mali and the remaining harvests cover 206 dates, with the index rising to 7,039.
+Uganda leads two groups. In barley it overlaps Ecuador for 32 days and Chile for 45, from November 1 through December 15. In wheat it shares just 17 dates with Burundi. A second wheat season in Mali gives the group much of its early coverage. Remove Mali and the remaining harvests cover 206 dates, with the index rising to 7,039.
 
 Myanmar offers another way to spread the work of a field survey. Its entire October to December sorghum window coincides with Chad and then Bolivia. A researcher gains an alternative location on 92 days without adding a single date. The index falls from 3,388 to 2,848.
 
