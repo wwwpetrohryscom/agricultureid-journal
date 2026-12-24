@@ -107,4 +107,5 @@ For a simultaneous inspection of groundnut harvesting, concentrate on overlap. L
 ## Further reading
 
 - [How long is the gap between two grain harvests?](/journal/data/grain-harvests-between-origins)
+- [See how overlapping harvests change fresh vegetable coverage](/journal/data/fresh-vegetables-two-origin-harvest-calendar)
 - [How AgricultureID labels the evidence](/journal/guides/verified-partial-and-not-yet-indexed)

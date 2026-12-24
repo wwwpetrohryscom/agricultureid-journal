@@ -102,4 +102,5 @@ Use the Global Crop Supply Calendar to compare the wider set of zones in each co
 ## Further reading
 
 - [How many harvest days do four sunflower zones cover?](/journal/data/oilseed-harvests-counting-days-once)
+- [Compare the same day-by-day test for two vegetable origins](/journal/data/fresh-vegetables-two-origin-harvest-calendar)
 - [How AgricultureID labels the evidence](/journal/guides/verified-partial-and-not-yet-indexed)
