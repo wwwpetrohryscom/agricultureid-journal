@@ -13,6 +13,77 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'barley-four-origins-bolivia-chile-ecuador-uganda': {
+    path: '/compare/seasons/barley-four-origins-bolivia-chile-ecuador-uganda',
+    label: 'Barley diversification across Bolivia, Chile, Ecuador and Uganda',
+  },
+  'wheat-mauritania-uganda-and-two-backups': {
+    path: '/compare/seasons/wheat-mauritania-uganda-and-two-backups',
+    label: 'Bread wheat coverage in Mauritania, Uganda, Ecuador and Malawi',
+  },
+  'rice-liberia-nine-days-in-august': {
+    path: '/compare/seasons/rice-liberia-nine-days-in-august',
+    label: 'Rice diversification in Ecuador, Ethiopia, Liberia and Mali',
+  },
+  'sorghum-mali-and-the-may-boundary': {
+    path: '/compare/seasons/sorghum-mali-and-the-may-boundary',
+    label: 'Sorghum diversification in Chad, Madagascar, Malawi and Mali',
+  },
+  'sunflower-tanzania-and-three-overlaps': {
+    path: '/compare/seasons/sunflower-tanzania-and-three-overlaps',
+    label: 'Sunflower harvest overlap in Tanzania, Mali, Malawi and Sudan',
+  },
+  'soybean-ecuador-liberia-and-short-windows': {
+    path: '/compare/seasons/soybean-ecuador-liberia-and-short-windows',
+    label:
+      'Soybean harvest overlap in Ecuador, Liberia, Kyrgyzstan and Sierra Leone',
+  },
+  'sesame-december-colombia-and-togo': {
+    path: '/compare/seasons/sesame-december-colombia-and-togo',
+    label: 'Sesame coverage in Colombia, Nepal, Sri Lanka and Togo',
+  },
+  'groundnut-timor-leste-and-three-seasonal-origins': {
+    path: '/compare/seasons/groundnut-timor-leste-and-three-seasonal-origins',
+    label:
+      'Groundnut diversification in Timor-Leste, Algeria, Nepal and Tunisia',
+  },
+  'cassava-niger-bolivia-and-december': {
+    path: '/compare/seasons/cassava-niger-bolivia-and-december',
+    label: 'Cassava coverage in Bolivia, Colombia, Niger and Somalia',
+  },
+  'potato-eritrea-chad-and-two-other-origins': {
+    path: '/compare/seasons/potato-eritrea-chad-and-two-other-origins',
+    label:
+      'Potato diversification in Chad, Chile, Eritrea and Equatorial Guinea',
+  },
+  'onion-ethiopia-chad-ecuador-and-cote-divoire': {
+    path: '/compare/seasons/onion-ethiopia-chad-ecuador-and-cote-divoire',
+    label: 'Onion coverage in Chad, Côte d’Ivoire, Ecuador and Ethiopia',
+  },
+  'garlic-equal-totals-different-gaps': {
+    path: '/compare/seasons/garlic-equal-totals-different-gaps',
+    label: 'Garlic diversification in Chad, Ecuador, Morocco and Tunisia',
+  },
+  'cucumber-may-pakistan-tunisia': {
+    path: '/compare/seasons/cucumber-may-pakistan-tunisia',
+    label: 'Cucumber coverage in Chad, Morocco, Pakistan and Tunisia',
+  },
+  'watermelon-april-mauritius-chad': {
+    path: '/compare/seasons/watermelon-april-mauritius-chad',
+    label: 'Watermelon coverage in Chad, Morocco, Mauritius and Pakistan',
+  },
+  'turnip-four-pairs-niger-pakistan-togo-tunisia': {
+    path: '/compare/seasons/turnip-four-pairs-niger-pakistan-togo-tunisia',
+    label: 'Turnip diversification in Niger, Pakistan, Togo and Tunisia',
+  },
+  'cabbage-somalia-june-july': {
+    path: '/compare/seasons/cabbage-somalia-june-july',
+    label: 'Cabbage diversification in Myanmar, Pakistan, Somalia and Tunisia',
+  },
+  'global-crop-supply-diversification-explorer': {
+    path: '/global-crop-supply-diversification-explorer',
+    label: 'Global Crop Supply Diversification Explorer',
+  },
   'barley-replacing-uganda-with-chile': {
     path: '/compare/seasons/barley-replacing-uganda-with-chile',
     label: 'Barley harvest resilience in Uganda, Ecuador and Mauritania',

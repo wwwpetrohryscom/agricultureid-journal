@@ -86,8 +86,8 @@ export default async function JournalHome() {
           Changing harvest origins
         </h2>
         <p className="mt-1 text-sm text-ink-600">
-          Follow one crop group from its first two calendars to the dates at
-          risk when a country drops out.
+          Follow each crop group from two harvest windows to the dates still
+          covered after two countries drop out.
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {harvestSeries.map((group) => (
@@ -194,6 +194,10 @@ const harvestSeries = [
         href: '/data/grain-harvest-dates-a-replacement-cannot-recover',
         title: 'Dates a replacement misses',
       },
+      {
+        href: '/data/grain-harvests-and-the-last-day-in-may',
+        title: 'Keeping every grain date',
+      },
     ],
   },
   {
@@ -210,6 +214,10 @@ const harvestSeries = [
       {
         href: '/data/oilseeds-when-annual-totals-hide-lost-weeks',
         title: 'When two months disappear',
+      },
+      {
+        href: '/data/oilseed-harvests-and-three-country-overlap',
+        title: 'Three countries in harvest',
       },
     ],
   },
@@ -228,6 +236,10 @@ const harvestSeries = [
         href: '/data/roots-and-bulbs-coverage-after-a-country-drops-out',
         title: 'The December onion gap',
       },
+      {
+        href: '/data/potatoes-and-cassava-keeping-december-covered',
+        title: 'The December handover',
+      },
     ],
   },
   {
@@ -244,6 +256,10 @@ const harvestSeries = [
       {
         href: '/data/vegetables-how-much-of-a-full-year-survives',
         title: 'The February handover',
+      },
+      {
+        href: '/data/vegetable-harvests-when-two-origins-drop-out',
+        title: 'Losing two vegetable origins',
       },
     ],
   },
