@@ -33,7 +33,31 @@ export function BrowseList({
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('');
   const [limit, setLimit] = useState<number | null>(null);
-  useEffect(() => setLimit(pageSize), [pageSize]);
+  useEffect(() => {
+    setLimit(pageSize);
+    // The series follows the full server-rendered archive. When that archive
+    // switches to its first page, keep shared links on the intended section.
+    if (location.hash !== '#harvest-series') return;
+    let frame = 0;
+    function alignSeries() {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        frame = requestAnimationFrame(() => {
+          if (location.hash === '#harvest-series')
+            document
+              .getElementById('harvest-series')
+              ?.scrollIntoView({ block: 'start', behavior: 'instant' });
+        });
+      });
+    }
+    alignSeries();
+    if (document.readyState !== 'complete')
+      window.addEventListener('load', alignSeries, { once: true });
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('load', alignSeries);
+    };
+  }, [pageSize]);
   const options = useMemo(
     () =>
       Array.from(
