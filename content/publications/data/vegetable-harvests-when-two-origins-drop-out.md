@@ -107,6 +107,8 @@ To reproduce the table, combine the local FAO seasonal windows for each country 
 
 ## Further reading
 
+- [What happens to vegetable harvest coverage on October 31?](/journal/data/vegetables-and-the-october-handover)
+
 - [Why do potatoes need two origins and cassava three?](/journal/data/potatoes-and-cassava-keeping-december-covered)
 - [How much of a full cucumber or watermelon calendar survives?](/journal/data/vegetables-how-much-of-a-full-year-survives)
 - [Which weeks disappear in a monthly vegetable calendar?](/journal/data/vegetable-harvest-gaps-for-a-buying-week)

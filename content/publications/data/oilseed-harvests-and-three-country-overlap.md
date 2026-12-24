@@ -115,6 +115,9 @@ The table uses local FAO windows in four selected countries per crop. Both endpo
 
 ## Further reading
 
+- [Why a lower oilseed concentration score can hide a shorter year](/journal/data/oilseeds-and-the-cost-of-a-lower-index)
+- [Which vegetable dates survive any two country losses?](/journal/data/vegetable-harvests-when-two-origins-drop-out)
+
 - [Which grain harvest needs four countries to keep every date?](/journal/data/grain-harvests-and-the-last-day-in-may)
 - [Can a six-day difference hide two lost months of groundnuts?](/journal/data/oilseeds-when-annual-totals-hide-lost-weeks)
 - [How much extra harvest time does an oilseed origin add?](/journal/data/oilseed-harvest-days-that-count-twice)

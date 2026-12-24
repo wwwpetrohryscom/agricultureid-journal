@@ -86,8 +86,8 @@ export default async function JournalHome() {
           Changing harvest origins
         </h2>
         <p className="mt-1 text-sm text-ink-600">
-          Follow each crop group from two harvest windows to the dates still
-          covered after two countries drop out.
+          Follow each crop group from local harvest dates to the countries that
+          cover them alone.
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {harvestSeries.map((group) => (
@@ -198,6 +198,10 @@ const harvestSeries = [
         href: '/data/grain-harvests-and-the-last-day-in-may',
         title: 'Keeping every grain date',
       },
+      {
+        href: '/data/grain-harvest-concentration-and-the-ninth-day',
+        title: 'Who covers the grain dates?',
+      },
     ],
   },
   {
@@ -218,6 +222,10 @@ const harvestSeries = [
       {
         href: '/data/oilseed-harvests-and-three-country-overlap',
         title: 'Three countries in harvest',
+      },
+      {
+        href: '/data/oilseeds-and-the-cost-of-a-lower-index',
+        title: 'The cost of a lower index',
       },
     ],
   },
@@ -240,6 +248,10 @@ const harvestSeries = [
         href: '/data/potatoes-and-cassava-keeping-december-covered',
         title: 'The December handover',
       },
+      {
+        href: '/data/potato-and-cassava-same-share-different-gaps',
+        title: 'Two harvest shares of 70%',
+      },
     ],
   },
   {
@@ -260,6 +272,10 @@ const harvestSeries = [
       {
         href: '/data/vegetable-harvests-when-two-origins-drop-out',
         title: 'Losing two vegetable origins',
+      },
+      {
+        href: '/data/vegetables-and-the-october-handover',
+        title: 'The October handover',
       },
     ],
   },

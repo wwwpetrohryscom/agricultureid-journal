@@ -111,6 +111,9 @@ We tested all 15 nonempty country combinations in each group against the same lo
 
 ## Further reading
 
+- [Which country carries the most grain harvest dates?](/journal/data/grain-harvest-concentration-and-the-ninth-day)
+- [Which vegetable dates survive any two country losses?](/journal/data/vegetable-harvests-when-two-origins-drop-out)
+
 - [How much of a full oilseed year has three harvest origins?](/journal/data/oilseed-harvests-and-three-country-overlap)
 - [Which grain harvest dates survive a change of origin?](/journal/data/grain-harvest-dates-a-replacement-cannot-recover)
 - [Which grain harvest gaps survive a third origin?](/journal/data/grain-calendar-gaps-after-a-third-origin)

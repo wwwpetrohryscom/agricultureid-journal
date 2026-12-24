@@ -113,6 +113,8 @@ The figures use the union of local FAO harvest dates within each country, exclud
 
 ## Further reading
 
+- [How two 70% harvest shares leave different gaps](/journal/data/potato-and-cassava-same-share-different-gaps)
+
 - [Which vegetable dates survive any two country losses?](/journal/data/vegetable-harvests-when-two-origins-drop-out)
 - [Why does a longer onion calendar still lose a week?](/journal/data/roots-and-bulbs-coverage-after-a-country-drops-out)
 - [Where do cassava, potato, onion and garlic harvests leave a break?](/journal/data/roots-and-bulbs-between-harvest-windows)

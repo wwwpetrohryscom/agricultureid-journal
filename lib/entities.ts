@@ -13,6 +13,82 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'barley-concentration-uganda-ecuador-chile-tanzania': {
+    path: '/compare/seasons/barley-concentration-uganda-ecuador-chile-tanzania',
+    label:
+      'Barley harvest concentration in Uganda, Ecuador, Chile and Tanzania',
+  },
+  'wheat-concentration-uganda-mali-burundi-timor-leste': {
+    path: '/compare/seasons/wheat-concentration-uganda-mali-burundi-timor-leste',
+    label: 'Bread wheat concentration in Uganda, Mali, Burundi and Timor-Leste',
+  },
+  'rice-concentration-ecuador-ethiopia-egypt-chile': {
+    path: '/compare/seasons/rice-concentration-ecuador-ethiopia-egypt-chile',
+    label: 'Rice harvest concentration in Ecuador, Ethiopia, Egypt and Chile',
+  },
+  'sorghum-concentration-madagascar-bolivia-chad-myanmar': {
+    path: '/compare/seasons/sorghum-concentration-madagascar-bolivia-chad-myanmar',
+    label: 'Sorghum concentration in Madagascar, Bolivia, Chad and Myanmar',
+  },
+  'sunflower-concentration-tanzania-morocco-tunisia-korea': {
+    path: '/compare/seasons/sunflower-concentration-tanzania-morocco-tunisia-korea',
+    label:
+      'Sunflower concentration in Tanzania, Morocco, Tunisia and North Korea',
+  },
+  'soybean-concentration-equatorial-guinea-sierra-leone': {
+    path: '/compare/seasons/soybean-concentration-equatorial-guinea-sierra-leone',
+    label:
+      'Soybean concentration in Equatorial Guinea, Sierra Leone, Mali and Morocco',
+  },
+  'sesame-concentration-togo-tunisia-eritrea-korea': {
+    path: '/compare/seasons/sesame-concentration-togo-tunisia-eritrea-korea',
+    label: 'Sesame concentration in Togo, Tunisia, Eritrea and North Korea',
+  },
+  'groundnut-concentration-timor-leste-kyrgyzstan': {
+    path: '/compare/seasons/groundnut-concentration-timor-leste-kyrgyzstan',
+    label:
+      'Groundnut concentration in Timor-Leste, Kyrgyzstan, Eritrea and North Korea',
+  },
+  'cassava-concentration-sierra-leone-and-chad': {
+    path: '/compare/seasons/cassava-concentration-sierra-leone-and-chad',
+    label:
+      'Cassava concentration in Sierra Leone, Chad, Cabo Verde and Equatorial Guinea',
+  },
+  'potato-concentration-eritrea-and-chad': {
+    path: '/compare/seasons/potato-concentration-eritrea-and-chad',
+    label:
+      'Potato harvest concentration in Eritrea, Chad, Mauritania and Malawi',
+  },
+  'onion-concentration-ethiopia-ecuador-bolivia-malawi': {
+    path: '/compare/seasons/onion-concentration-ethiopia-ecuador-bolivia-malawi',
+    label:
+      'Onion harvest concentration in Ethiopia, Ecuador, Bolivia and Malawi',
+  },
+  'garlic-concentration-chad-ecuador-mauritius-pakistan': {
+    path: '/compare/seasons/garlic-concentration-chad-ecuador-mauritius-pakistan',
+    label: 'Garlic concentration in Chad, Ecuador, Mauritius and Pakistan',
+  },
+  'cucumber-concentration-chad-pakistan-tunisia-cabo-verde': {
+    path: '/compare/seasons/cucumber-concentration-chad-pakistan-tunisia-cabo-verde',
+    label: 'Cucumber concentration in Chad, Pakistan, Tunisia and Cabo Verde',
+  },
+  'watermelon-concentration-morocco-october-handover': {
+    path: '/compare/seasons/watermelon-concentration-morocco-october-handover',
+    label: 'Watermelon concentration in Morocco, Cabo Verde, Chile and Togo',
+  },
+  'turnip-concentration-pakistan-nepal-niger-togo': {
+    path: '/compare/seasons/turnip-concentration-pakistan-nepal-niger-togo',
+    label: 'Turnip harvest concentration in Pakistan, Nepal, Niger and Togo',
+  },
+  'cabbage-concentration-myanmar-pakistan-ghana-somalia': {
+    path: '/compare/seasons/cabbage-concentration-myanmar-pakistan-ghana-somalia',
+    label:
+      'Cabbage harvest concentration in Myanmar, Pakistan, Ghana and Somalia',
+  },
+  'global-crop-supply-concentration-explorer': {
+    path: '/global-crop-supply-concentration-explorer',
+    label: 'Global Crop Supply Concentration Explorer',
+  },
   'barley-four-origins-bolivia-chile-ecuador-uganda': {
     path: '/compare/seasons/barley-four-origins-bolivia-chile-ecuador-uganda',
     label: 'Barley diversification across Bolivia, Chile, Ecuador and Uganda',
