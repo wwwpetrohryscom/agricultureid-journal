@@ -108,4 +108,5 @@ These calculations use local FAO harvest periods and omit individual full-year e
 ## Further reading
 
 - [Which grain harvest gaps survive a third origin?](/journal/data/grain-calendar-gaps-after-a-third-origin)
+- [Compare vegetable dates at the scale of a single week](/journal/data/vegetable-harvest-gaps-for-a-buying-week)
 - [How AgricultureID labels the evidence](/journal/guides/verified-partial-and-not-yet-indexed)

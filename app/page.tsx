@@ -81,6 +81,37 @@ export default async function JournalHome() {
         </section>
       )}
 
+      <section className="mt-12" aria-label="Harvest calendar series">
+        <h2 className="font-serif text-xl text-forest-900">
+          Changing harvest origins
+        </h2>
+        <p className="mt-1 text-sm text-ink-600">
+          Follow one crop group from its first two calendars to the dates at
+          risk when a country drops out.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {harvestSeries.map((group) => (
+            <div
+              key={group.title}
+              className="rounded-lg border border-ink-100 bg-parchment-50 p-4"
+            >
+              <h3 className="font-medium text-forest-900">{group.title}</h3>
+              <ul className="mt-3 space-y-3 text-sm text-forest-800">
+                {group.links.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      className="underline underline-offset-4"
+                      href={item.href}
+                    >
+                      {item.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
       <section className="mt-12" aria-label="Sections">
         <h2 className="font-serif text-xl text-forest-900">Sections</h2>
         <p className="mt-1 text-sm text-ink-600">
@@ -146,3 +177,74 @@ export default async function JournalHome() {
     </Container>
   );
 }
+
+const harvestSeries = [
+  {
+    title: 'Grains',
+    links: [
+      {
+        href: '/data/grain-harvests-between-origins',
+        title: 'Between two harvests',
+      },
+      {
+        href: '/data/grain-calendar-gaps-after-a-third-origin',
+        title: 'What a third origin adds',
+      },
+      {
+        href: '/data/grain-harvest-dates-a-replacement-cannot-recover',
+        title: 'Dates a replacement misses',
+      },
+    ],
+  },
+  {
+    title: 'Oilseeds',
+    links: [
+      {
+        href: '/data/oilseed-harvests-counting-days-once',
+        title: 'Counting a date once',
+      },
+      {
+        href: '/data/oilseed-harvest-days-that-count-twice',
+        title: 'Where seasons overlap',
+      },
+      {
+        href: '/data/oilseeds-when-annual-totals-hide-lost-weeks',
+        title: 'When two months disappear',
+      },
+    ],
+  },
+  {
+    title: 'Roots and bulbs',
+    links: [
+      {
+        href: '/data/root-and-bulb-harvests-across-new-year',
+        title: 'Seasons across New Year',
+      },
+      {
+        href: '/data/roots-and-bulbs-between-harvest-windows',
+        title: 'Finding open weeks',
+      },
+      {
+        href: '/data/roots-and-bulbs-coverage-after-a-country-drops-out',
+        title: 'The December onion gap',
+      },
+    ],
+  },
+  {
+    title: 'Vegetables',
+    links: [
+      {
+        href: '/data/fresh-vegetables-two-origin-harvest-calendar',
+        title: 'Comparing two origins',
+      },
+      {
+        href: '/data/vegetable-harvest-gaps-for-a-buying-week',
+        title: 'Timing a buying week',
+      },
+      {
+        href: '/data/vegetables-how-much-of-a-full-year-survives',
+        title: 'The February handover',
+      },
+    ],
+  },
+];

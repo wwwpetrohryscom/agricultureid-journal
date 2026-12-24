@@ -104,4 +104,5 @@ For sorghum, start with the 19 uncovered dates. Four fall in January, one in May
 ## Further reading
 
 - [How much extra harvest time does an oilseed origin add?](/journal/data/oilseed-harvest-days-that-count-twice)
+- [How a short vegetable gap changes a weekly order](/journal/data/vegetable-harvest-gaps-for-a-buying-week)
 - [How AgricultureID labels the evidence](/journal/guides/verified-partial-and-not-yet-indexed)

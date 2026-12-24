@@ -13,6 +13,74 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'barley-replacing-uganda-with-chile': {
+    path: '/compare/seasons/barley-replacing-uganda-with-chile',
+    label: 'Barley harvest resilience in Uganda, Ecuador and Mauritania',
+  },
+  'wheat-replacing-uganda-with-malawi': {
+    path: '/compare/seasons/wheat-replacing-uganda-with-malawi',
+    label: 'Bread wheat resilience in Uganda, Mali and Timor-Leste',
+  },
+  'rice-replacing-ecuador-with-mauritania': {
+    path: '/compare/seasons/rice-replacing-ecuador-with-mauritania',
+    label: 'Rice harvest resilience in Ecuador, Egypt and Chile',
+  },
+  'sorghum-replacing-madagascar-with-malawi': {
+    path: '/compare/seasons/sorghum-replacing-madagascar-with-malawi',
+    label: 'Sorghum resilience in Madagascar, Bolivia and Liberia',
+  },
+  'sunflower-replacing-ethiopia-with-tanzania': {
+    path: '/compare/seasons/sunflower-replacing-ethiopia-with-tanzania',
+    label: 'Sunflower resilience in Ethiopia, Sudan and Mali',
+  },
+  'soybean-replacing-ecuador-with-mali': {
+    path: '/compare/seasons/soybean-replacing-ecuador-with-mali',
+    label: 'Soybean resilience in Ecuador, Equatorial Guinea and Morocco',
+  },
+  'sesame-replacing-togo-with-morocco': {
+    path: '/compare/seasons/sesame-replacing-togo-with-morocco',
+    label: 'Sesame resilience in Togo, Somalia and Jordan',
+  },
+  'groundnut-replacing-colombia-with-sierra-leone': {
+    path: '/compare/seasons/groundnut-replacing-colombia-with-sierra-leone',
+    label: 'Groundnut resilience in Colombia, Malawi and Eritrea',
+  },
+  'cassava-replacing-niger-with-sierra-leone': {
+    path: '/compare/seasons/cassava-replacing-niger-with-sierra-leone',
+    label: 'Cassava resilience in Niger, Cabo Verde and Somalia',
+  },
+  'potato-replacing-eritrea-with-chile': {
+    path: '/compare/seasons/potato-replacing-eritrea-with-chile',
+    label: 'Potato resilience in Eritrea, Chad and Mauritius',
+  },
+  'onion-replacing-chad-with-bolivia': {
+    path: '/compare/seasons/onion-replacing-chad-with-bolivia',
+    label: 'Onion resilience in Chad, Ethiopia and Pakistan',
+  },
+  'garlic-replacing-ecuador-with-morocco': {
+    path: '/compare/seasons/garlic-replacing-ecuador-with-morocco',
+    label: 'Garlic resilience in Ecuador, Mauritius and Sudan',
+  },
+  'cucumber-replacing-chad-with-sudan': {
+    path: '/compare/seasons/cucumber-replacing-chad-with-sudan',
+    label: 'Cucumber resilience in Chad, Morocco and Tunisia',
+  },
+  'watermelon-replacing-morocco-with-pakistan': {
+    path: '/compare/seasons/watermelon-replacing-morocco-with-pakistan',
+    label: 'Watermelon resilience in Morocco, Togo and Cabo Verde',
+  },
+  'turnip-replacing-pakistan-with-togo': {
+    path: '/compare/seasons/turnip-replacing-pakistan-with-togo',
+    label: 'Turnip resilience in Pakistan, Nepal and Tunisia',
+  },
+  'cabbage-replacing-myanmar-with-cabo-verde': {
+    path: '/compare/seasons/cabbage-replacing-myanmar-with-cabo-verde',
+    label: 'Cabbage resilience in Myanmar, Ghana and Tunisia',
+  },
+  'global-crop-supply-resilience-explorer': {
+    path: '/global-crop-supply-resilience-explorer',
+    label: 'Global Crop Supply Resilience Explorer',
+  },
   'barley-chile-uganda-ecuador': {
     path: '/compare/seasons/barley-chile-uganda-ecuador',
     label: 'Barley coverage in Chile, Uganda and Ecuador',
