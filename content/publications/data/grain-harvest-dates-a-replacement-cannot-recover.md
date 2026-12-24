@@ -110,6 +110,8 @@ These calculations use local FAO harvest windows with both endpoints included. A
 
 ## Further reading
 
+- [Which grain harvest needs four countries to keep every date?](/journal/data/grain-harvests-and-the-last-day-in-may)
+- [Compare the weeks lost in vegetable calendars](/journal/data/vegetables-how-much-of-a-full-year-survives)
 - [Can a six-day difference hide two lost months of groundnuts?](/journal/data/oilseeds-when-annual-totals-hide-lost-weeks)
 - [Which grain harvest gaps survive a third origin?](/journal/data/grain-calendar-gaps-after-a-third-origin)
 - [How long is the gap between two grain harvests?](/journal/data/grain-harvests-between-origins)

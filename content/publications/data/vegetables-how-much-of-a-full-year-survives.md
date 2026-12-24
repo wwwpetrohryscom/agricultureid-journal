@@ -107,6 +107,7 @@ These examples use recurring FAO dates, include the opening and closing days and
 
 ## Further reading
 
+- [Which vegetable dates survive any two country losses?](/journal/data/vegetable-harvests-when-two-origins-drop-out)
 - [Why does a longer onion calendar still lose a week?](/journal/data/roots-and-bulbs-coverage-after-a-country-drops-out)
 - [Which weeks disappear in a monthly vegetable calendar?](/journal/data/vegetable-harvest-gaps-for-a-buying-week)
 - [When can a produce buyer compare two origins in the same week?](/journal/data/fresh-vegetables-two-origin-harvest-calendar)

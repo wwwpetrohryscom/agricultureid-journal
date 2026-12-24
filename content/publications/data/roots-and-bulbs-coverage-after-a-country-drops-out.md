@@ -113,6 +113,7 @@ Each comparison combines the local FAO records by country, omits whole-year entr
 
 ## Further reading
 
+- [Why do potatoes need two origins and cassava three?](/journal/data/potatoes-and-cassava-keeping-december-covered)
 - [How much of a full cucumber or watermelon calendar survives?](/journal/data/vegetables-how-much-of-a-full-year-survives)
 - [Where do cassava, potato, onion and garlic harvests leave a break?](/journal/data/roots-and-bulbs-between-harvest-windows)
 - [Can three potato seasons cover the turn of the year?](/journal/data/root-and-bulb-harvests-across-new-year)

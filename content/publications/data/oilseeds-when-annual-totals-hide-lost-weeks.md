@@ -113,6 +113,8 @@ The calculation excludes individual full-year entries, including one in the Colo
 
 ## Further reading
 
+- [How much of a full oilseed year has three harvest origins?](/journal/data/oilseed-harvests-and-three-country-overlap)
+- [Check a second case where annual totals hide a gap](/journal/data/vegetables-how-much-of-a-full-year-survives)
 - [Which grain harvest dates survive a change of origin?](/journal/data/grain-harvest-dates-a-replacement-cannot-recover)
 - [How much extra harvest time does an oilseed origin add?](/journal/data/oilseed-harvest-days-that-count-twice)
 - [How many harvest days do four sunflower zones cover?](/journal/data/oilseed-harvests-counting-days-once)
