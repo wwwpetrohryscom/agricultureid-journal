@@ -13,6 +13,74 @@
  * slugs, and in the main platform's own rendered-link audit.
  */
 export const DATA_PAGES = {
+  'barley-chile-uganda-ecuador': {
+    path: '/compare/seasons/barley-chile-uganda-ecuador',
+    label: 'Barley coverage in Chile, Uganda and Ecuador',
+  },
+  'bread-wheat-sudan-uganda-mali': {
+    path: '/compare/seasons/bread-wheat-sudan-uganda-mali',
+    label: 'Bread wheat coverage in Sudan, Uganda and Mali',
+  },
+  'rice-chile-ethiopia-ecuador': {
+    path: '/compare/seasons/rice-chile-ethiopia-ecuador',
+    label: 'Rice coverage in Chile, Ethiopia and Ecuador',
+  },
+  'sorghum-madagascar-chad-bolivia': {
+    path: '/compare/seasons/sorghum-madagascar-chad-bolivia',
+    label: 'Sorghum coverage in Madagascar, Chad and Bolivia',
+  },
+  'sunflower-mali-tunisia-tanzania': {
+    path: '/compare/seasons/sunflower-mali-tunisia-tanzania',
+    label: 'Sunflower coverage in Mali, Tunisia and Tanzania',
+  },
+  'soybean-morocco-sierra-leone-equatorial-guinea': {
+    path: '/compare/seasons/soybean-morocco-sierra-leone-equatorial-guinea',
+    label: 'Soybean coverage in Morocco, Sierra Leone and Equatorial Guinea',
+  },
+  'sesame-sri-lanka-nepal-togo': {
+    path: '/compare/seasons/sesame-sri-lanka-nepal-togo',
+    label: 'Sesame coverage in Sri Lanka, Nepal and Togo',
+  },
+  'groundnut-kyrgyzstan-sierra-leone-bangladesh': {
+    path: '/compare/seasons/groundnut-kyrgyzstan-sierra-leone-bangladesh',
+    label: 'Groundnut coverage in Kyrgyzstan, Sierra Leone and Bangladesh',
+  },
+  'cassava-niger-somalia-bolivia': {
+    path: '/compare/seasons/cassava-niger-somalia-bolivia',
+    label: 'Cassava coverage in Niger, Somalia and Bolivia',
+  },
+  'potato-mauritius-malawi-eritrea': {
+    path: '/compare/seasons/potato-mauritius-malawi-eritrea',
+    label: 'Potato coverage in Mauritius, Malawi and Eritrea',
+  },
+  'onion-ethiopia-chad-ecuador': {
+    path: '/compare/seasons/onion-ethiopia-chad-ecuador',
+    label: 'Onion coverage in Ethiopia, Chad and Ecuador',
+  },
+  'garlic-mauritius-chad-ecuador': {
+    path: '/compare/seasons/garlic-mauritius-chad-ecuador',
+    label: 'Garlic coverage in Mauritius, Chad and Ecuador',
+  },
+  'cucumber-cabo-verde-chad-pakistan': {
+    path: '/compare/seasons/cucumber-cabo-verde-chad-pakistan',
+    label: 'Cucumber coverage in Cabo Verde, Chad and Pakistan',
+  },
+  'watermelon-nepal-chad-morocco': {
+    path: '/compare/seasons/watermelon-nepal-chad-morocco',
+    label: 'Watermelon coverage in Nepal, Chad and Morocco',
+  },
+  'turnip-nepal-tunisia-togo': {
+    path: '/compare/seasons/turnip-nepal-tunisia-togo',
+    label: 'Turnip coverage in Nepal, Tunisia and Togo',
+  },
+  'cabbage-pakistan-somalia-myanmar': {
+    path: '/compare/seasons/cabbage-pakistan-somalia-myanmar',
+    label: 'Cabbage coverage in Pakistan, Somalia and Myanmar',
+  },
+  'global-crop-supply-gap-explorer': {
+    path: '/global-crop-supply-gap-explorer',
+    label: 'Global Crop Supply Gap Explorer',
+  },
   'maize-colombia-zimbabwe': {
     path: '/compare/seasons/maize-colombia-zimbabwe',
     label: 'Maize harvests in Colombia and Zimbabwe',
