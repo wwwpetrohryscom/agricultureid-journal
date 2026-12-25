@@ -1,3 +1,4 @@
+import { PageActions } from '@/components/library/LibraryControls';
 import { socialImage } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import '@/styles/globals.css';
@@ -69,6 +70,7 @@ export default async function RootLayout({
               platform. Mounted once, never per page. */}
           <EcosystemBar />
           <JournalHeader sections={sections} />
+          <PageActions libraryHref="https://agricultureid.com/my-agricultureid" />
           <main id="main-content" className="flex-1">
             {children}
           </main>

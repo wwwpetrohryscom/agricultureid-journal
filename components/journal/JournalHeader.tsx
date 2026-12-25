@@ -34,6 +34,12 @@ export function JournalHeader({ sections }: { sections: readonly Section[] }) {
             aria-label="AgricultureID resources"
             className="flex flex-wrap gap-x-4 gap-y-2 text-sm font-medium text-forest-700"
           >
+            <a
+              className="font-semibold hover:underline"
+              href={platformUrl('my-agricultureid')}
+            >
+              My AgricultureID
+            </a>
             <a className="hover:underline" href={platformUrl('explore')}>
               All topics
             </a>
